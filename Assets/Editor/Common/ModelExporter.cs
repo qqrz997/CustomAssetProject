@@ -71,13 +71,13 @@ namespace Editor.Common
         
             var tempDir = new DirectoryInfo(TempDirPath);
         
-            if (string.IsNullOrWhiteSpace(asset.Name))
-                warnings.Add($"{nameof(asset.Name)} is empty.");
+            if (string.IsNullOrWhiteSpace(asset.ObjectName))
+                warnings.Add($"{nameof(asset.ObjectName)} is empty.");
             if (string.IsNullOrWhiteSpace(asset.Author))
                 warnings.Add($"{nameof(asset.Author)} is empty.");
 
             var assetModel = new AssetModel(imageFileName,
-                asset.Name,
+                asset.ObjectName,
                 asset.Author,
                 new() { { AssetPlatform.PC, new(pcAssetFileName) } }
             );

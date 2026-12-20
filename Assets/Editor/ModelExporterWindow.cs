@@ -66,7 +66,7 @@ public class ModelExporterWindow : EditorWindow
 
     private void DrawSaberExportBox(IExportableAsset asset)
     {
-        UITools.CenterHeader(asset.Name, Color.white);
+        UITools.CenterHeader(asset.ObjectName, Color.white);
         GUILayout.BeginVertical("box");
         
         if (!asset.GameObject)
@@ -84,7 +84,7 @@ public class ModelExporterWindow : EditorWindow
         }
             
         GUILayout.Space(5);
-        GUILayout.Label($"Export \"{asset.Name}\" by \"{asset.Author}\"");
+        GUILayout.Label($"Export \"{asset.AssetName}\" by \"{asset.Author}\"");
             
         GUILayout.Space(5);
         if (GUILayout.Button("Select"))

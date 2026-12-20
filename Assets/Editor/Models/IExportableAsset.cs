@@ -12,7 +12,8 @@ namespace Editor.Models
         
         GameObject GameObject { get; }
         
-        string Name { get; }
+        string ObjectName { get; }
+        string AssetName { get; }
         string Author { get; }
         Texture2D AssetIcon { get; }
         

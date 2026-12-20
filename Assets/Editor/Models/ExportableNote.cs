@@ -14,7 +14,8 @@ namespace Editor.Models
         {
             leftNoteArrow = descriptor.leftNoteArrow;
             GameObject = descriptor.gameObject;
-            Name = descriptor.name;
+            ObjectName = descriptor.name;
+            AssetName = descriptor.noteName;
             Author = descriptor.authorName;
             AssetIcon = descriptor.icon;
         }
@@ -25,7 +26,8 @@ namespace Editor.Models
 
         public GameObject GameObject { get; }
         
-        public string Name { get; }
+        public string ObjectName { get; }
+        public string AssetName { get; }
         public string Author { get; }
         public Texture2D AssetIcon { get; }
 
