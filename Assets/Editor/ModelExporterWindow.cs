@@ -15,7 +15,7 @@ public class ModelExporterWindow : EditorWindow
     private Vector2 scrollPosition = Vector2.zero;
     private bool isExporting;
 
-    [MenuItem("Window/BS Asset Project/Exporter")]
+    [MenuItem("Window/BS Asset Project/Exporter", priority = 51)]
     public static void ShowWindow()
     {
         GetWindow<ModelExporterWindow>(false, "Exporter");

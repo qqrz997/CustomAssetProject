@@ -20,7 +20,7 @@ public class NoteTools : EditorWindow
     private const float ChainHeadHeight = 0.287384f;
     private const float ChainSegmentHeight = 0.07999998f;
     
-    [MenuItem("Window/BS Asset Project/Note Tools")]
+    [MenuItem("Window/BS Asset Project/Note Tools", priority = 102)]
     public static void OpenNoteTools()
     {
         GetWindow<NoteTools>(false, "Note Tools");

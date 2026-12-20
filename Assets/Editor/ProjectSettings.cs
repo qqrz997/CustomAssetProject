@@ -27,6 +27,7 @@ internal class ProjectSettings : ScriptableObject
     internal static SerializedObject GetSerializedSettings() => 
         new(GetOrCreateSettings());
 
+    [MenuItem("Window/BS Asset Project/Project Settings", priority = 1)]
     internal static void OpenSettingsScreen()
     {
         SettingsService.OpenProjectSettings("Project/BS Asset Project");

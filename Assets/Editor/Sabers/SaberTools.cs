@@ -26,7 +26,7 @@ public class SaberTools : EditorWindow
     
     private Vector2 scrollPos = Vector2.zero;
 
-    [MenuItem("Window/BS Asset Project/Saber Tools")]
+    [MenuItem("Window/BS Asset Project/Saber Tools", priority = 101)]
     public static void OpenSaberTools()
     {
         GetWindow<SaberTools>(false, "Saber Tools");
