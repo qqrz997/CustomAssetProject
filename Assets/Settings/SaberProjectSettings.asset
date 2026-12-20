@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7d1780ae66217b4386844d4d011c194, type: 3}
+  m_Name: SaberProjectSettings
+  m_EditorClassIdentifier: 
+  beatSaberPath: H:/SteamLibrary/steamapps/common/Beat Saber Manager/BSManager/BSInstances/1.44.2
+  author: qqrz
+  exportFilename: '{AuthorName}-{ModelName}'
+  showOverlay: 1
+  showGuides: 1
+  guidesTransparency: 1
+  showTrailGuides: 1
+  showTrailPreview: 1
+  trailPreviewLength: 0.3
+  colorScheme:
+    saberAColor: {r: 0.784, g: 0.078, b: 0.078, a: 1}
+    saberBColor: {r: 0.157, g: 0.557, b: 0.824, a: 1}
+    obstaclesColor: {r: 1, g: 0.188, b: 0.188, a: 1}
+    environmentColor0: {r: 0.85, g: 0.085, b: 0.085, a: 1}
+    environmentColor1: {r: 0.019, g: 0.675, b: 1, a: 1}
+    environmentColorW: {r: 1, g: 1, b: 1, a: 1}
+    environmentColor0Boost: {r: 0.85, g: 0, b: 0.85, a: 1}
+    environmentColor1Boost: {r: 0, g: 0.85, b: 0.85, a: 1}
+    environmentColorWBoost: {r: 1, g: 1, b: 1, a: 1}
