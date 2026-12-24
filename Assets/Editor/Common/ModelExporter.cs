@@ -49,9 +49,11 @@ namespace Editor.Common
     
         private static void Export(IExportableAsset asset)
         {
-            const string pcAssetFileName = "pc";
             const string metadataFileName = "metadata.json";
             const string imageFileName = "cover.png";
+
+            var guid = Guid.NewGuid();
+            var pcAssetFileName = $"pc-{guid:N}";
             
             if (!asset.GameObject)
             {
