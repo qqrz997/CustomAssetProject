@@ -1,8 +1,8 @@
 {
     "manifestVersion": 1,
     "project": "CustomAssetProject",
-    "version": "0.0.2.1",
-    "generatedAt": "2026-12-27T13:19:47Z",
+    "version": "0.0.3",
+    "generatedAt": "2026-12-27T13:31:45Z",
     "files": [
         {
             "path": ".gitattributes",
@@ -423,6 +423,16 @@
             "path": "Assets/Editor/Updater/UpdateVersionChecker.cs.meta",
             "sha256": "77337e4e877faa91cf1f55aa94be269a6779bd658fb9047e99d2818f5a26f729",
             "sizeBytes": 60
+        },
+        {
+            "path": "Assets/Editor/Updater/dummy.mat",
+            "sha256": "a5d8863f49ca6f17e5d040327151da134fdf6014ff354c46b81b7b34aa09b089",
+            "sizeBytes": 3662
+        },
+        {
+            "path": "Assets/Editor/Updater/dummy.mat.meta",
+            "sha256": "a3d04fe50fad93e80f5e28d23f27d7f502cbc1c5949ee301c3dea74dc0fda40c",
+            "sizeBytes": 188
         },
         {
             "path": "Assets/Editor/Welcome.cs",
