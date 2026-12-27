@@ -1,8 +1,8 @@
 {
     "manifestVersion": 1,
     "project": "CustomAssetProject",
-    "version": "0.1.0",
-    "generatedAt": "2026-12-27T10:07:41Z",
+    "version": "0.0.1",
+    "generatedAt": "2026-12-27T11:22:29Z",
     "files": [
         {
             "path": ".gitattributes",
@@ -11,8 +11,8 @@
         },
         {
             "path": ".gitignore",
-            "sha256": "908111726e99060640e14692a280ae93991666a085319fdcccea06498e17bfa3",
-            "sizeBytes": 3808
+            "sha256": "7e23358cf152e4bf23c4453f315179a7288f333a89e556857cd76f0bf64d4760",
+            "sizeBytes": 3851
         },
         {
             "path": "Assemblies.meta",
@@ -340,6 +340,56 @@
             "sizeBytes": 243
         },
         {
+            "path": "Assets/Editor/Updater.meta",
+            "sha256": "9b47529c23a7d416f6d72ade04b4aadca7f00cb6cfeeeba8dcffeaa6620aeb74",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/Editor/Updater/ManifestFile.cs",
+            "sha256": "c1588461e643abf16e8343bed41be95832dfd533d0b76b587ffe1c8c8964d2e1",
+            "sizeBytes": 149
+        },
+        {
+            "path": "Assets/Editor/Updater/ManifestFile.cs.meta",
+            "sha256": "7788e0b233f632db475775776d01625d0328af90f17381fc7bdf3284a0c147cb",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Updater/ProjectManifest.cs",
+            "sha256": "a225009d36e658dda09a782224005def0015fabcc97ef0d8f2a0608081d4818c",
+            "sizeBytes": 227
+        },
+        {
+            "path": "Assets/Editor/Updater/ProjectManifest.cs.meta",
+            "sha256": "f638abaa1a56d7ab12fd00b0a59a2cb1f0f3f5e93cdc3fb247e68f2dcbc867d0",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Updater/UpdateManifestComparer.cs.meta",
+            "sha256": "4f7ca8faf458df94f0aebdbd8030681f9d8f5bebf5b36d6f71cb46a7b5b14d29",
+            "sizeBytes": 59
+        },
+        {
+            "path": "Assets/Editor/Updater/UpdateManifestGenerator.cs",
+            "sha256": "c71b2c70f77c454530d71af6e2f50b4a51b3e083f6f82addaf1b1e08f4a3c2bf",
+            "sizeBytes": 8020
+        },
+        {
+            "path": "Assets/Editor/Updater/UpdateManifestGenerator.cs.meta",
+            "sha256": "d6c677480a1750bb921e017f5eb617a2eaf7cc93e3ff1341cdab120a7376b264",
+            "sizeBytes": 59
+        },
+        {
+            "path": "Assets/Editor/Updater/UpdateVersionChecker.cs",
+            "sha256": "c5b9279b08fe11494fb61a45104f4114c2a94c66cc7fa13f10d0904242b7ec87",
+            "sizeBytes": 9605
+        },
+        {
+            "path": "Assets/Editor/Updater/UpdateVersionChecker.cs.meta",
+            "sha256": "2cc9ccb053332b34fbd159eac80849274e30400091fd4424f504036faa22a16e",
+            "sizeBytes": 59
+        },
+        {
             "path": "Assets/Editor/Welcome.cs",
             "sha256": "090aab13cb0a474d08226de6e3d9b914844a47e176257fccf278aff7df46712b",
             "sizeBytes": 596
@@ -458,11 +508,6 @@
             "path": "Assets/Settings/Rendering/BeatSaberBloomRendererFeature.cs.meta",
             "sha256": "69827c661d35b2fada0dea07edc03dfb63205693bcffc0f7c705539bf9db35fb",
             "sizeBytes": 59
-        },
-        {
-            "path": "Assets/Settings/SaberProjectSettings.asset",
-            "sha256": "fd9dfd689204464a1e58076f220c1e7b95b345722adf0ff3c61ee118c29c3284",
-            "sizeBytes": 1203
         },
         {
             "path": "Assets/Settings/SaberProjectSettings.asset.meta",
