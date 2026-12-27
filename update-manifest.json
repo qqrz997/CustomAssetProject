@@ -1,8 +1,8 @@
 {
     "manifestVersion": 1,
     "project": "CustomAssetProject",
-    "version": "0.0.6",
-    "generatedAt": "2026-12-27T14:10:24Z",
+    "version": "0.0.7",
+    "generatedAt": "2026-12-27T15:01:41Z",
     "files": [
         {
             "path": ".gitattributes",
@@ -381,8 +381,8 @@
         },
         {
             "path": "Assets/Editor/Updater/ProjectManifest.cs",
-            "sha256": "e4004c2ec3f273fd9ab94350b0eca46a1e249ff6b3dec8c662084d0f46c77451",
-            "sizeBytes": 217
+            "sha256": "1975879c2d0e1902244056b38078256a348c43db8945d79c09ffc65ee8ea7190",
+            "sizeBytes": 1361
         },
         {
             "path": "Assets/Editor/Updater/ProjectManifest.cs.meta",
@@ -401,8 +401,8 @@
         },
         {
             "path": "Assets/Editor/Updater/UpdateInstaller.cs",
-            "sha256": "8a6a66d33b8815da7ff4fd69749d6e3b4b87c45dfb64d59f6f9ea1151abfe59e",
-            "sizeBytes": 14488
+            "sha256": "ffd6d2c00e17d64d68655c473429f8dcd70c618fd84f5fcc6cb2a041b618de29",
+            "sizeBytes": 9974
         },
         {
             "path": "Assets/Editor/Updater/UpdateInstaller.cs.meta",
@@ -448,6 +448,16 @@
             "path": "Assets/Editor/Updater/UpdateVersionChecker.cs.meta",
             "sha256": "2cc9ccb053332b34fbd159eac80849274e30400091fd4424f504036faa22a16e",
             "sizeBytes": 59
+        },
+        {
+            "path": "Assets/Editor/Updater/UpdaterUtils.cs",
+            "sha256": "987725a6254526f7ec4f9ff8676b77030f71c66d9f1366b2d79c3fc9e11d6d3f",
+            "sizeBytes": 1396
+        },
+        {
+            "path": "Assets/Editor/Updater/UpdaterUtils.cs.meta",
+            "sha256": "8a97b35953f0a3529aed6ef85c0bf3ff93dcffc63b28b02ed63aa57165c95909",
+            "sizeBytes": 86
         },
         {
             "path": "Assets/Editor/Welcome.cs",
