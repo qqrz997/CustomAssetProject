@@ -1,0 +1,963 @@
+{
+    "manifestVersion": 1,
+    "project": "CustomAssetProject",
+    "version": "0.1.0",
+    "generatedAt": "2026-12-27T10:07:41Z",
+    "files": [
+        {
+            "path": ".gitattributes",
+            "sha256": "1a1dbe176bc233b499d35a57db7513f2941c99ab9759f177830c9149be99005b",
+            "sizeBytes": 66
+        },
+        {
+            "path": ".gitignore",
+            "sha256": "908111726e99060640e14692a280ae93991666a085319fdcccea06498e17bfa3",
+            "sizeBytes": 3808
+        },
+        {
+            "path": "Assemblies.meta",
+            "sha256": "b6b28f1237ea992c60103bda6b79fff64319b2d5622672ca954e4c272c65497f",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/Assemblies.meta",
+            "sha256": "e996f26dd926e7cf6e27df321fa135fd1b428233aa5cbd481912ced85ec93a06",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/Assemblies/AssetComponents.dll",
+            "sha256": "ee62efee6607cc9b5d271ef44fde557dc90c8133e2912f102e2ce480f5bb700e",
+            "sizeBytes": 12800
+        },
+        {
+            "path": "Assets/Assemblies/AssetComponents.dll.meta",
+            "sha256": "c3ab9323681b69a40544d6f6eb258e0d155ff92eac3f9f625df804c8a256f59b",
+            "sizeBytes": 59
+        },
+        {
+            "path": "Assets/CustomNote.prefab.meta",
+            "sha256": "ed4b5aca9e3c80b44e3f7677552b0969f2a2429db9f5bc076bcefb37cee24784",
+            "sizeBytes": 154
+        },
+        {
+            "path": "Assets/CustomSaber.prefab.meta",
+            "sha256": "270710d0a27d309209f762d12fd42d6552c4636c63c1b414003a4ac785d9a844",
+            "sizeBytes": 154
+        },
+        {
+            "path": "Assets/Editor.meta",
+            "sha256": "4e665698e8d582a3ce4b45fe739d8fa05515d67e56d7a9700867b090793ac2c9",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/Editor/BeatSaberLauncher.cs",
+            "sha256": "8716c616a478d405e005b91f7363c6f60fb96cd72e7cdfb1bcdf2355fe64781b",
+            "sizeBytes": 2679
+        },
+        {
+            "path": "Assets/Editor/BeatSaberLauncher.cs.meta",
+            "sha256": "068071cd378a30a3f6165e8b2533747a4c585d9d393c2ea9d585c32ccefd34be",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Common.meta",
+            "sha256": "207a14599bd2b01ec7f22d0303b9dcf29bd10ae101c4253f067a406cb0bdc782",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/Editor/Common/ModelExporter.cs",
+            "sha256": "9b61fd7f2d5c64e689438eaf5eec34603d87f1007cd6406487d7571b0d4b3086",
+            "sizeBytes": 7469
+        },
+        {
+            "path": "Assets/Editor/Common/ModelExporter.cs.meta",
+            "sha256": "63c97a0ce80b2a4a2252529f17aa30ee071fa7f284b88956a24ed38738efb125",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Common/UITools.cs",
+            "sha256": "34b27aa27767a32c53a29fd92e744b0f02c1a4d5b7c70d87637549d0e5e07854",
+            "sizeBytes": 2077
+        },
+        {
+            "path": "Assets/Editor/Common/UITools.cs.meta",
+            "sha256": "f39dfce24ea8b0973595f7ee9c01b564224e72dd9d60de57046db476ea08181f",
+            "sizeBytes": 243
+        },
+        {
+            "path": "Assets/Editor/Common/ValidationMessage.cs",
+            "sha256": "d5a20da74b8a504e2d3f075410cddfd953b23a7a17e07647593c155bc1672aaa",
+            "sizeBytes": 932
+        },
+        {
+            "path": "Assets/Editor/Common/ValidationMessage.cs.meta",
+            "sha256": "68808415758bceb2937f8140690e1bc0375129e2342755cb11de35e466db15c2",
+            "sizeBytes": 83
+        },
+        {
+            "path": "Assets/Editor/Extensions.meta",
+            "sha256": "c5330b384493e57185e82d568f85ed4678c7d63131a61c1962201b463b531377",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Extensions/GameObjectExtensions.cs",
+            "sha256": "151da987ad8e9c4e1ac349add3f28992dd1badc568996b149df7af6e61ed543f",
+            "sizeBytes": 394
+        },
+        {
+            "path": "Assets/Editor/Extensions/GameObjectExtensions.cs.meta",
+            "sha256": "d0070807fdd3e9bbae39104933fe0f79525bd6596a2e0a3751571ff141f8af31",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Extensions/ProjectSettingsExtensions.cs",
+            "sha256": "56f8ea2a326351cdcf83876506ee934609042128679aa247776f2513f67acd38",
+            "sizeBytes": 747
+        },
+        {
+            "path": "Assets/Editor/Extensions/ProjectSettingsExtensions.cs.meta",
+            "sha256": "fde79511077f58a093a973d1c3017afdab5294ee8046948dfa8c45dab866d135",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Extensions/ReflectionUtil.cs",
+            "sha256": "ac07cefe4df95b8efd6f9a940db71c694d1c781deb7a827ad78e5a971edadc2e",
+            "sizeBytes": 441
+        },
+        {
+            "path": "Assets/Editor/Extensions/ReflectionUtil.cs.meta",
+            "sha256": "5e5ddae924f9ad8abd42d9ff0489db26acd901106368283d89246009ffee411a",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Inspector.meta",
+            "sha256": "bb35baf95cec9d70dbbaf3a0175ae442447c2b752b5811d19bf38825eda50554",
+            "sizeBytes": 83
+        },
+        {
+            "path": "Assets/Editor/Inspector/OptionalPropertyDrawer.cs",
+            "sha256": "72818d3436f3b1bbe11a15bb2a7072f874863bd4adec95b2d9a5847bcd3df6f0",
+            "sizeBytes": 607
+        },
+        {
+            "path": "Assets/Editor/Inspector/OptionalPropertyDrawer.cs.meta",
+            "sha256": "af9460d0d94f3a3819bff5bbbd5fd536492cddd18a8d93719f6ce92f8cb408fa",
+            "sizeBytes": 83
+        },
+        {
+            "path": "Assets/Editor/Inspector/TrailColorerDrawer.cs",
+            "sha256": "8e4bfb34a166b6fbfaf97d5982d3c26a7890f264a27e22530cb3d162d28b3369",
+            "sizeBytes": 2713
+        },
+        {
+            "path": "Assets/Editor/Inspector/TrailColorerDrawer.cs.meta",
+            "sha256": "a1409081aa28a21435b22e643dd1e612742e1f9ae06f749f4868d5ce5805d59a",
+            "sizeBytes": 59
+        },
+        {
+            "path": "Assets/Editor/MaterialColorerPreviewer.cs",
+            "sha256": "89c500c4c80e0e49c1d1e600103eac84c2ce50f1292a6e5279e08e2bbfc89f35",
+            "sizeBytes": 1051
+        },
+        {
+            "path": "Assets/Editor/MaterialColorerPreviewer.cs.meta",
+            "sha256": "d312f19140b4fa1b5267b9f7bf9d23fd2e299f58de6278691cf06a594d2ae0c3",
+            "sizeBytes": 59
+        },
+        {
+            "path": "Assets/Editor/ModelExporterWindow.cs",
+            "sha256": "76b3f0c28586551459d4923d344cdbb9eccc5e46e898f0a3e17a6bef0eacf985",
+            "sizeBytes": 3748
+        },
+        {
+            "path": "Assets/Editor/ModelExporterWindow.cs.meta",
+            "sha256": "6bd16a0a743370fc779c2ba1d37843103d7cf9789a229b4c7be283b9ebe30734",
+            "sizeBytes": 243
+        },
+        {
+            "path": "Assets/Editor/Models.meta",
+            "sha256": "9a79935ee352d7911d2acece0d1b4cc6cfa5cf9f52e8c7ba07df1766e896686a",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Models/AssetMetadata.cs",
+            "sha256": "c829f8d42fb25a7df5d7cfb7dd9c83e3487ef1bd19f50cd226adea19b93a9a4c",
+            "sizeBytes": 216
+        },
+        {
+            "path": "Assets/Editor/Models/AssetMetadata.cs.meta",
+            "sha256": "df0692f778d8b0c0831eb3f1baff01bab82b965ac0332d9ca09b0cecb40cde25",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Models/AssetModel.cs",
+            "sha256": "a5732c1c35cfd1b7256856088ae9473816caaaf8406025becbabfb8fd06a0261",
+            "sizeBytes": 624
+        },
+        {
+            "path": "Assets/Editor/Models/AssetModel.cs.meta",
+            "sha256": "054bd8b2b0d89881d77b868e5eb79b02283c97600a8e6d9fdd435bd0dce6ca53",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Models/AssetPlatform.cs",
+            "sha256": "c1882715fd3ad2576612875f0e82a009c97be7633031820224dbab1c0956b736",
+            "sizeBytes": 93
+        },
+        {
+            "path": "Assets/Editor/Models/AssetPlatform.cs.meta",
+            "sha256": "7b19b34b9df66bc17dc86cd2842475870f03febf2258b2c9103a3f642355cf98",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Models/ExportableNote.cs",
+            "sha256": "9e9c3d3b39a6a6591ee51b8a396cac9d3d1add7d3ff1ebaf3afe9c20bdf49295",
+            "sizeBytes": 1265
+        },
+        {
+            "path": "Assets/Editor/Models/ExportableNote.cs.meta",
+            "sha256": "62f9f9cc579a4b02aa71225271301f50d0368755b9e62a0bac05c6399096954b",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Models/ExportableSaber.cs",
+            "sha256": "4ec5933b055aad7e24219ae926b960203c6065043c3c123871f5ee6126cae937",
+            "sizeBytes": 2990
+        },
+        {
+            "path": "Assets/Editor/Models/ExportableSaber.cs.meta",
+            "sha256": "2f3c0505177122b78de19eff77ef8a16f01a87f3837f3d63a3cce4c368ec6ac9",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Models/IExportableAsset.cs",
+            "sha256": "0362be441be808442538f8d4c17ea796144b6ca6ec4504fb61397d141fe02e32",
+            "sizeBytes": 589
+        },
+        {
+            "path": "Assets/Editor/Models/IExportableAsset.cs.meta",
+            "sha256": "c20604714ec9fc34a8196fbe73ad72e67deff466fbd1eada52f26e22d53613b8",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Models/MockColorScheme.cs",
+            "sha256": "18a23238f64c529edc25f9c535448179b405252436630b98e12fbe249d4c5103",
+            "sizeBytes": 1669
+        },
+        {
+            "path": "Assets/Editor/Models/MockColorScheme.cs.meta",
+            "sha256": "6089710ed57a7aec905bba7b473a86a67c1b68797eccf0901cbf50e9cb2dba85",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Models/SaberInfo.cs",
+            "sha256": "efe2655346307196bf15073f3c12d1e34df50c26726b74be6668f1e3b4f5e598",
+            "sizeBytes": 1471
+        },
+        {
+            "path": "Assets/Editor/Models/SaberInfo.cs.meta",
+            "sha256": "54c94145e2630d9cc174972ff1492978edf1989c984316a65c59a7a416c0b2b3",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Editor/Notes.meta",
+            "sha256": "9371ebd3c0664a6450098fd6e733d6ad4530acfef1a153fdd38bdddd68a7acd4",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/Editor/Notes/NoteTools.cs",
+            "sha256": "bb1a4209fc4f121357918d8ba08ebf23a0e8306ab25c3edbf5eec0fb69355665",
+            "sizeBytes": 7062
+        },
+        {
+            "path": "Assets/Editor/Notes/NoteTools.cs.meta",
+            "sha256": "5c2f532ba40ca9192b4706a7fd6d1d9f43526522bfa9132800ff0fa44a76eed2",
+            "sizeBytes": 59
+        },
+        {
+            "path": "Assets/Editor/Notes/bombMesh.txt",
+            "sha256": "d1a445b6444d95093a069327f26adfdf8be83249aa9edfde7048250871b168d6",
+            "sizeBytes": 7889
+        },
+        {
+            "path": "Assets/Editor/Notes/bombMesh.txt.meta",
+            "sha256": "6407992e4b74bf54f1d3e9187d3b9d27f4e88fc7eb3b7c76a1c9fbcafd700a50",
+            "sizeBytes": 158
+        },
+        {
+            "path": "Assets/Editor/ProjectSettings.cs",
+            "sha256": "9252dacf5fa77d33e65b836eddfedcdb783e372b050b1756e5416c50071c4e9e",
+            "sizeBytes": 1896
+        },
+        {
+            "path": "Assets/Editor/ProjectSettings.cs.meta",
+            "sha256": "dc65bbd4b40bf11ee44fd73868bffd9f80b50026c66b8ea2c30ef453f357a8b9",
+            "sizeBytes": 243
+        },
+        {
+            "path": "Assets/Editor/ProjectSettingsRegister.cs",
+            "sha256": "ff5151a1a6cd3c7c231e7d9dc85b8b55b9b09fea8eb4552262970b10cb42c3c0",
+            "sizeBytes": 5114
+        },
+        {
+            "path": "Assets/Editor/ProjectSettingsRegister.cs.meta",
+            "sha256": "1f145a88d134b3dd5524ab1c3d95b8b44f9ccc14166da7966b7d794ea7157364",
+            "sizeBytes": 243
+        },
+        {
+            "path": "Assets/Editor/Sabers.meta",
+            "sha256": "9c519231b750297307c5d598a0a163b6d18bdc37ae1fb67c2dc15a1ac73c2097",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/Editor/Sabers/SaberProjectOverlay.cs",
+            "sha256": "6f15a34b3c6e706504a3bc8538564623d5c6695579229d327accecf9146a75e2",
+            "sizeBytes": 1707
+        },
+        {
+            "path": "Assets/Editor/Sabers/SaberProjectOverlay.cs.meta",
+            "sha256": "32f9a9e31d78c7a7117699df600199ba6181df10677d489c725b14319ad53da9",
+            "sizeBytes": 243
+        },
+        {
+            "path": "Assets/Editor/Sabers/SaberTools.cs",
+            "sha256": "4fdbf474d07bc2e54473cc6c2aaf792039dacfef3f3da823a8fb1c80664a8576",
+            "sizeBytes": 6992
+        },
+        {
+            "path": "Assets/Editor/Sabers/SaberTools.cs.meta",
+            "sha256": "1bf3f833603b5c2220274f11561a9995e4547a58c6f66a61053e5503e3d6795a",
+            "sizeBytes": 243
+        },
+        {
+            "path": "Assets/Editor/Sabers/StaticTrailPreview.cs",
+            "sha256": "cb232888fdcce834cbad23337731750b5c67cc7b839eea4e394e55d549e4f762",
+            "sizeBytes": 2089
+        },
+        {
+            "path": "Assets/Editor/Sabers/StaticTrailPreview.cs.meta",
+            "sha256": "162a8f13f400cf8e5e03ecb778518e8a67d495e0bbe51a1d8cf99dc9f307bcc3",
+            "sizeBytes": 243
+        },
+        {
+            "path": "Assets/Editor/Welcome.cs",
+            "sha256": "090aab13cb0a474d08226de6e3d9b914844a47e176257fccf278aff7df46712b",
+            "sizeBytes": 596
+        },
+        {
+            "path": "Assets/Editor/Welcome.cs.meta",
+            "sha256": "6425466252d8584e785bea9c958396385fb46250f808fb755bc582a5240805d9",
+            "sizeBytes": 59
+        },
+        {
+            "path": "Assets/Editor/WelcomeWindow.cs",
+            "sha256": "160329745c70d2d902afed14ba73fef09dfe001fef92a3bbac06566ecd7ce617",
+            "sizeBytes": 1214
+        },
+        {
+            "path": "Assets/Editor/WelcomeWindow.cs.meta",
+            "sha256": "9c6d401e936ac82d644441f496949be9971937d758072474a87869eb1926f107",
+            "sizeBytes": 86
+        },
+        {
+            "path": "Assets/Scenes.meta",
+            "sha256": "9fcb486456420f40cfca7b833d6c4fe6a72fd2b86c192a744a2bdcd14b5a46e7",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/Scenes/Notes.unity",
+            "sha256": "28529bf5e8f6177d57b392272791a42185d248d56babf3539cd27c56225eb724",
+            "sizeBytes": 25714
+        },
+        {
+            "path": "Assets/Scenes/Notes.unity.meta",
+            "sha256": "681bb6e5e41b5341ac7fe3176a9db909b8099aec97a5aa2737e76bffda720c26",
+            "sizeBytes": 155
+        },
+        {
+            "path": "Assets/Scenes/Sabers.unity",
+            "sha256": "692360b8ad5384616330521dadac7384638533a07b8488dd7826a4fae7c25197",
+            "sizeBytes": 20902
+        },
+        {
+            "path": "Assets/Scenes/Sabers.unity.meta",
+            "sha256": "6f60513eca989dce649bdce5162fe886c33936286239ec0ec9e5312cb46fbc4c",
+            "sizeBytes": 155
+        },
+        {
+            "path": "Assets/Scenes/XRDeviceSimualtor.unity",
+            "sha256": "12d7c3567d969f050988b0339c330a2f4e4b0086b39aa77b748ff03e83c63383",
+            "sizeBytes": 20168
+        },
+        {
+            "path": "Assets/Scenes/XRDeviceSimualtor.unity.meta",
+            "sha256": "f7cddba097367d814da359178c126b73417ec8ee12027bd69977c16a0b065ad0",
+            "sizeBytes": 155
+        },
+        {
+            "path": "Assets/Scripts.meta",
+            "sha256": "e85176988afda8ab0324053c59e096c95b4fa54244becc989d9a1f78ca982aac",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/Scripts/EventTester.cs",
+            "sha256": "691220038b0015ef3e33f48871e18a201c75435e75ff09ffdd1cd385168175b7",
+            "sizeBytes": 3720
+        },
+        {
+            "path": "Assets/Scripts/EventTester.cs.meta",
+            "sha256": "26a1768f6a09ae7c230bd8cdf75d63d47d590a3346930e4435f374de1f15a4ce",
+            "sizeBytes": 243
+        },
+        {
+            "path": "Assets/Scripts/Scripts.asmdef",
+            "sha256": "cd84f6a2d6c13eabb9ee75cd88f469fae4a9bdc9c36dfcc0aa55643d97c6d01e",
+            "sizeBytes": 26
+        },
+        {
+            "path": "Assets/Scripts/Scripts.asmdef.meta",
+            "sha256": "c898e89509c9ab6bcd1148b797231251404b3e709f313dcfdfe1ed115caf255b",
+            "sizeBytes": 166
+        },
+        {
+            "path": "Assets/Settings.meta",
+            "sha256": "74b58d8e4bd94e6fd93702963fa6ad10e7ff50cc31e579bf1581ab063ef9d231",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/Settings/DefaultVolumeProfile.asset",
+            "sha256": "d0d1a11bf272f124cd968cfd50441d3085b1bbce6aa1acb09df069a10412bb54",
+            "sizeBytes": 18721
+        },
+        {
+            "path": "Assets/Settings/DefaultVolumeProfile.asset.meta",
+            "sha256": "00fd6a0223afbd629d3a599c87f557e8b9f3bf463b7c00d5f38088c42f69dc59",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/Settings/Rendering.meta",
+            "sha256": "ed7987724fe779d761c9733826a2853d3de9db958762155b1feb39da6e933cd8",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/Settings/Rendering/BeatSaberBloom.shader",
+            "sha256": "9659c7fe4b4935069a85cf9237a3d4db2a62643de96cc8c2da316f3eddee7c3b",
+            "sizeBytes": 6978
+        },
+        {
+            "path": "Assets/Settings/Rendering/BeatSaberBloom.shader.meta",
+            "sha256": "3eb4b2a9ed440c0f3f8c26551ff590f1b9c1bbd298e600961917ab15f52f7dee",
+            "sizeBytes": 204
+        },
+        {
+            "path": "Assets/Settings/Rendering/BeatSaberBloomRendererFeature.cs",
+            "sha256": "9f01447e11426190b7a7164c12d8bbcdcb68b2e4a5e38e1b539abfac0ee6be6e",
+            "sizeBytes": 13323
+        },
+        {
+            "path": "Assets/Settings/Rendering/BeatSaberBloomRendererFeature.cs.meta",
+            "sha256": "69827c661d35b2fada0dea07edc03dfb63205693bcffc0f7c705539bf9db35fb",
+            "sizeBytes": 59
+        },
+        {
+            "path": "Assets/Settings/SaberProjectSettings.asset",
+            "sha256": "fd9dfd689204464a1e58076f220c1e7b95b345722adf0ff3c61ee118c29c3284",
+            "sizeBytes": 1203
+        },
+        {
+            "path": "Assets/Settings/SaberProjectSettings.asset.meta",
+            "sha256": "8290d534e7a8256a3b2bbac1297e1db494fc32d0ab018b73c76f9a3edabd71b1",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/Settings/URP Asset Renderer.asset",
+            "sha256": "ad679d20787852d27943cc71af3e78fd3d5f02c95a5be442ec856ec477f0ca1b",
+            "sizeBytes": 3083
+        },
+        {
+            "path": "Assets/Settings/URP Asset Renderer.asset.meta",
+            "sha256": "f325c39e5426adfeb25556074f9988d12aaff140d0ff7a5a65e9c0acb50ed465",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/Settings/URP Asset.asset",
+            "sha256": "3c205ffe4e22f36533e496077d35ab6de06ce07c085fcb7025f14d9aecd8623b",
+            "sizeBytes": 4319
+        },
+        {
+            "path": "Assets/Settings/URP Asset.asset.meta",
+            "sha256": "fe77c83d838c23dcfd3f44345f16bb206ae5b3bd89c3d8edc8e3715637bf7a90",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/Settings/URP Global Settings.asset",
+            "sha256": "13b22d4d832475ddba6fd8a9d07c2fe877f02be2a20fc5de8b4356d10b2a0e9c",
+            "sizeBytes": 14734
+        },
+        {
+            "path": "Assets/Settings/URP Global Settings.asset.meta",
+            "sha256": "2c2c5d761564659c52d355b851b1e88687a387be1c6e5e8b5b757dd9d47a222b",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/Settings/URP.meta",
+            "sha256": "53f391609703f60b15a5fa5a9ad01f06cfe3c581c74c2e024c7afad3043f8d93",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/Settings/URP/High_PipelineAsset.asset",
+            "sha256": "a233855ca1c0c7712c60a9a8be70cbe3652c9562c60d6623b7d1f3ed3da2fde5",
+            "sizeBytes": 4234
+        },
+        {
+            "path": "Assets/Settings/URP/High_PipelineAsset.asset.meta",
+            "sha256": "daf9eb6dff490d31706899bbcad17802cfd6ae3b02a740aaded4a778a9d9b548",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/Settings/URP/High_PipelineAsset_ForwardRenderer.asset",
+            "sha256": "3e17ab974067851d68d08d547a573d21b2b4fa616e3f2e6341232101b4d3354c",
+            "sizeBytes": 1803
+        },
+        {
+            "path": "Assets/Settings/URP/High_PipelineAsset_ForwardRenderer.asset.meta",
+            "sha256": "0d78fdc3247210d95c56b3697560c967fb75d6c5d2a0ac7177263412648e96a9",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/Settings/URP/Low_PipelineAsset.asset",
+            "sha256": "937b9a3daed681826777c079d159688ab027acca114ddec573612a12edfcbe71",
+            "sizeBytes": 4233
+        },
+        {
+            "path": "Assets/Settings/URP/Low_PipelineAsset.asset.meta",
+            "sha256": "03872e8c8a30da5202226f2509252b748486d455d148319fa74e17c8437296c6",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/Settings/URP/Low_PipelineAsset_ForwardRenderer.asset",
+            "sha256": "9c199a8443ba2b76a4cf63a5b9e84356aae821888dfcb5770df6182323466714",
+            "sizeBytes": 1802
+        },
+        {
+            "path": "Assets/Settings/URP/Low_PipelineAsset_ForwardRenderer.asset.meta",
+            "sha256": "ef3c920db934b292f87bc0ff6f7197546b81e83d2ab6c67dafa8b6ea465af970",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/Settings/URP/Medium_PipelineAsset.asset",
+            "sha256": "9552f63aa39ed376d4e01c9463e4bdd7f8473c346e6970bc5326123aa148022f",
+            "sizeBytes": 4236
+        },
+        {
+            "path": "Assets/Settings/URP/Medium_PipelineAsset.asset.meta",
+            "sha256": "3018234927b3219f5a323c2e7bd99d3a508bc9e671cb028cb90f0e410b3f23d1",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/Settings/URP/Medium_PipelineAsset_ForwardRenderer.asset",
+            "sha256": "421ef9838cc4f3ace01e960689bc498beb8d1e2127b4a59919199342e6072bb2",
+            "sizeBytes": 1805
+        },
+        {
+            "path": "Assets/Settings/URP/Medium_PipelineAsset_ForwardRenderer.asset.meta",
+            "sha256": "36fd4676895d7269a339880910e7401899f6e6f92aea6c9076016df101fe8271",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/Settings/URP/Very High_PipelineAsset.asset",
+            "sha256": "7f39418ba4bac5c9262d79a19ccbf359c483dc3fa713c0ca6792fbfc6b7306fe",
+            "sizeBytes": 4239
+        },
+        {
+            "path": "Assets/Settings/URP/Very High_PipelineAsset.asset.meta",
+            "sha256": "b29fda71f8d1a6ea18b51ce633593e390b48f4ca6791d12d13afdfacfa580723",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/Settings/URP/Very High_PipelineAsset_ForwardRenderer.asset",
+            "sha256": "b3ed88e2eb224b7e9e4dc9b6c1ed4a62f7f8277007ebc7164dc83817eb44bcb8",
+            "sizeBytes": 1808
+        },
+        {
+            "path": "Assets/Settings/URP/Very High_PipelineAsset_ForwardRenderer.asset.meta",
+            "sha256": "3f08be39ff9dd4ee0a22e6aef3bf8f69f6adda2a0b3d17d9166e4527eae56eb1",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/Settings/URP/Very Low_PipelineAsset.asset",
+            "sha256": "43c5926fcfbb5bdf9a9145afebe27fa63a4c3b0c5eaccb68d7b0a3db939b4b5c",
+            "sizeBytes": 4238
+        },
+        {
+            "path": "Assets/Settings/URP/Very Low_PipelineAsset.asset.meta",
+            "sha256": "d43b9a415a1421d03301ca5212f8e9f7f88c5a8a0781706323f727e09c615dd0",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/Settings/URP/Very Low_PipelineAsset_ForwardRenderer.asset",
+            "sha256": "2fe08d58b251f7e94fb6904c51e7aa3821fc754709ee6f4eef86200d36f197de",
+            "sizeBytes": 1807
+        },
+        {
+            "path": "Assets/Settings/URP/Very Low_PipelineAsset_ForwardRenderer.asset.meta",
+            "sha256": "6ecb322e501e7d7a58f7a98267914e9d670a57b53da6eaa01c06b308245b1a47",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/TextMesh Pro.meta",
+            "sha256": "8529d84d190a68aeb1a16e0a90308081bd30a738dbcc63c63b2a93c53b9a11b3",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/TextMesh Pro/Fonts.meta",
+            "sha256": "11e80153fa39b86efadb8917ecde12a0402fe0729f2c88f6f8d1999f3fb04748",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/TextMesh Pro/Resources.meta",
+            "sha256": "167448559db07c9857b206a0f5a0aedcd6a6dad900d618b35b0702d636573805",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/TextMesh Pro/Resources/Fonts & Materials.meta",
+            "sha256": "8917470a9265beb1ef55a28c6a3718eb12ec8004554499998cc345056247995f",
+            "sizeBytes": 191
+        },
+        {
+            "path": "Assets/TextMesh Pro/Resources/Sprite Assets.meta",
+            "sha256": "5605affac803b81f876f35577f075c9b7e5ea73cf812fdfcc74277bf0f40140e",
+            "sizeBytes": 191
+        },
+        {
+            "path": "Assets/TextMesh Pro/Resources/Style Sheets.meta",
+            "sha256": "1fdf0423552f46284fb97894f36adcd34d32e595aaf5c7cf1ce38a2349faaf89",
+            "sizeBytes": 191
+        },
+        {
+            "path": "Assets/TextMesh Pro/Shaders.meta",
+            "sha256": "c109eb7e331affedb377f7051df3d4881f8529b65f9593234585713e6e94ed30",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/TextMesh Pro/Sprites.meta",
+            "sha256": "41e002b97ba2235689fba502d1ee4419f50ea0095cd3632cdc50bc90ca8a94de",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/XR.meta",
+            "sha256": "c3f3736e1bfa5b8676b4ad8e94a9f83b279acca73b8c26e518b4172514b7da07",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/XR/Loaders.meta",
+            "sha256": "83dfcd83224f7c751bedd943f0f76acb68111e44029bd2e27443f2ff3e957e70",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/XR/Loaders/MockHMDLoader.asset",
+            "sha256": "0d470bdad97cefa59fcc24f579ee8d46d373d8ce2f4335db03b71d70a8a415f5",
+            "sizeBytes": 402
+        },
+        {
+            "path": "Assets/XR/Loaders/MockHMDLoader.asset.meta",
+            "sha256": "49b694fc34fd7a0d9c52124857f4ca16f937fbe0f557c4ff7498aa80149ce037",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/XR/Loaders/OculusLoader.asset",
+            "sha256": "4c007a01c41e8aedcfdebc4f19d69ec3f37cb7001117704fb888c3622afb7da2",
+            "sizeBytes": 401
+        },
+        {
+            "path": "Assets/XR/Loaders/OculusLoader.asset.meta",
+            "sha256": "73d2e169651a71d7d8b0ae7d1e687e68cfcd528adafb723677767a27912ee34f",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/XR/Loaders/OpenXRLoader.asset",
+            "sha256": "6489cd5500c64a356888e57846a3b8580b288e18b5bbe7472bc13a10405d7915",
+            "sizeBytes": 401
+        },
+        {
+            "path": "Assets/XR/Loaders/OpenXRLoader.asset.meta",
+            "sha256": "d601de6d8f55b4071ff8c352191d97876c79bca6b9f804091d0b6bbd7f1f7c9d",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/XR/Settings.meta",
+            "sha256": "03e19a04bc1fe5d9ed4eae73156edc65f98207864cdb8b29d2836ee4627911d0",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/XR/Settings/MockHMDBuildSettings.asset",
+            "sha256": "38ddeb25f2d3f202fdb4c839a430fc91c3672ce5dace2ef64506eb085cb3d83e",
+            "sizeBytes": 471
+        },
+        {
+            "path": "Assets/XR/Settings/MockHMDBuildSettings.asset.meta",
+            "sha256": "cf76bdc6dcd5e5d2b24f6bb07480c11d9dbee328a46cd35adb4270c24a312cc1",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/XR/Settings/OculusSettings.asset",
+            "sha256": "74e3e2ad6bed676f6c80e19debb04ef2aa3d3e2b1509361c2b7f5974fed68afb",
+            "sizeBytes": 940
+        },
+        {
+            "path": "Assets/XR/Settings/OculusSettings.asset.meta",
+            "sha256": "f24f532bf02a376cf6fccf98218855928f97d793c23564b98123b151e0cab179",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/XR/Settings/OpenXR Editor Settings.asset",
+            "sha256": "625f67bd9748b0c2d1c801fecab16938701fe2cb026ab28f6353e5db6d58d922",
+            "sizeBytes": 470
+        },
+        {
+            "path": "Assets/XR/Settings/OpenXR Editor Settings.asset.meta",
+            "sha256": "f27e4aa89281c13c92b230071726bffd86ee48bf960dc6dbe0a136bbe793660b",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/XR/Settings/OpenXR Package Settings.asset",
+            "sha256": "a75e2b48ece7642899d21e686e0f1eb2d130ed6221d554c9a907d7df260a464c",
+            "sizeBytes": 27128
+        },
+        {
+            "path": "Assets/XR/Settings/OpenXR Package Settings.asset.meta",
+            "sha256": "bc6974d6ad79bc1c73364cb56564e439a52df681db8cbfd025f842d4594e5964",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/XR/XRGeneralSettingsPerBuildTarget.asset",
+            "sha256": "f0ae8180daa6a4c86130ebf9da9f74ffcbca0ae6ea50815aa664f972adf9fcbc",
+            "sizeBytes": 2458
+        },
+        {
+            "path": "Assets/XR/XRGeneralSettingsPerBuildTarget.asset.meta",
+            "sha256": "2c962562d4638a35668a16c5bf82d6295b29643e6b56675880835d5207ba7b23",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/XRI.meta",
+            "sha256": "db68e7d4b99b818a941a2adc66b8850a9db66cb5ff2b44fb20be4a4fd460f3b9",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/XRI/Settings.meta",
+            "sha256": "a0ccd26a81c70035f9d808f4d09a347fc643a7ed428059c389d51814c9f29877",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/XRI/Settings/Resources.meta",
+            "sha256": "5e9f70f1ff41be41e3dbecfb26f3ceb4969bf434ad84618cebcefbef819d8c44",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/XRI/Settings/Resources/InteractionLayerSettings.asset",
+            "sha256": "f235987e7c92498641384e12883f998a7f439c3ebeff05fa686d8cb6a0a1605e",
+            "sizeBytes": 596
+        },
+        {
+            "path": "Assets/XRI/Settings/Resources/InteractionLayerSettings.asset.meta",
+            "sha256": "64a0e88dd0a0c1f2df8e4039b40b73cd725b0d746405f6d1673a466e5a7626ec",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/XRI/Settings/Resources/XRDeviceSimulatorSettings.asset",
+            "sha256": "dc4750cd727e8f921d3e5fbc822448b7f33e2911041fc4adf68769cd3cab2e16",
+            "sizeBytes": 538
+        },
+        {
+            "path": "Assets/XRI/Settings/Resources/XRDeviceSimulatorSettings.asset.meta",
+            "sha256": "994e5052bd85fe061c62271b95106edbb534cb904fc3d79ee4aaacbbabe5b495",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Assets/XRI/Settings/XRInteractionEditorSettings.asset",
+            "sha256": "1b636bab1fc7037950cb520488cfccc1d5d317dacf1f653436137ab592271697",
+            "sizeBytes": 453
+        },
+        {
+            "path": "Assets/XRI/Settings/XRInteractionEditorSettings.asset.meta",
+            "sha256": "27b9d28e716e412b16288e2ed9289201a5fea334aa10917b4fbf6ee2a27b7e49",
+            "sizeBytes": 189
+        },
+        {
+            "path": "Editor.meta",
+            "sha256": "33d9e1803e1a049d3b581ad9cf7a4ecf66dce083e8a8005812b41ed3e4856277",
+            "sizeBytes": 172
+        },
+        {
+            "path": "InGameShaders.meta",
+            "sha256": "30f3ab09eb2188193a488263435e4ef9dbdffe52cdb70d22eefc2ad38958d1ee",
+            "sizeBytes": 172
+        },
+        {
+            "path": "LICENSE",
+            "sha256": "662d9dbfd549dae31f706c091619ced6a8dbb4216f32466160c83dd73d045059",
+            "sizeBytes": 1085
+        },
+        {
+            "path": "LICENSE.meta",
+            "sha256": "bf9f1fcc0804fe488f0f09b5f729d9be22abc68c32667dfc09891d608e23f2ad",
+            "sizeBytes": 155
+        },
+        {
+            "path": "Packages/manifest.json",
+            "sha256": "782a9e5a5685a64fcc7d11d63cad1df3c11aeaa16b48a8572e092345ae6e8c48",
+            "sizeBytes": 1731
+        },
+        {
+            "path": "Packages/packages-lock.json",
+            "sha256": "114e5ccd0391c3260af528e555f03b9c0ba4bf61bbab9c7f1667b1ee3164b919",
+            "sizeBytes": 13811
+        },
+        {
+            "path": "PersistentData.meta",
+            "sha256": "eb4aab1a8004a65e9f65323daad7ec68eeb27bdcc1b855146770cd56c6e9a29d",
+            "sizeBytes": 172
+        },
+        {
+            "path": "ProjectSettings/AudioManager.asset",
+            "sha256": "9a554916fe138ebcad8443ee9b079363ecc72795c39d0e80f5f7ca99e2c6f5e7",
+            "sizeBytes": 443
+        },
+        {
+            "path": "ProjectSettings/ClusterInputManager.asset",
+            "sha256": "40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623",
+            "sizeBytes": 114
+        },
+        {
+            "path": "ProjectSettings/DynamicsManager.asset",
+            "sha256": "67900c2934d84fa99a3cbc8701e931840f3f008781fa8d7b842a10794f082e65",
+            "sizeBytes": 1287
+        },
+        {
+            "path": "ProjectSettings/EditorBuildSettings.asset",
+            "sha256": "e8aee770bb1c57d3682126d164d072b3b59cba56f08adf4518a92e4025b72b92",
+            "sizeBytes": 599
+        },
+        {
+            "path": "ProjectSettings/EditorSettings.asset",
+            "sha256": "e6c7e89aac7e40eca750cb6363d8cb67882803ed18cbbe36d8c2d9387e01b90b",
+            "sizeBytes": 1563
+        },
+        {
+            "path": "ProjectSettings/GraphicsSettings.asset",
+            "sha256": "3557dd89cbeda8c9818a6afd97da65b399232c09764b925e54862eb4f3b2f93d",
+            "sizeBytes": 2554
+        },
+        {
+            "path": "ProjectSettings/InputManager.asset",
+            "sha256": "60c83ae48e29a782141f99032eb38e803d18475124ff5224fbd1fd81b233f051",
+            "sizeBytes": 9754
+        },
+        {
+            "path": "ProjectSettings/MemorySettings.asset",
+            "sha256": "1e8379a461b10ae09f3f696911088c16875d63e87ed5f2d95df9e1892703f9fd",
+            "sizeBytes": 1192
+        },
+        {
+            "path": "ProjectSettings/MultiplayerManager.asset",
+            "sha256": "aba89fd1a1ddad182727ad82727e536d27372e90328a8196da2a4560398983dd",
+            "sizeBytes": 157
+        },
+        {
+            "path": "ProjectSettings/NavMeshAreas.asset",
+            "sha256": "7ebbf8f53b8033104e1878b95ca07a28d0954092d81c220f14196a42f651e658",
+            "sizeBytes": 1361
+        },
+        {
+            "path": "ProjectSettings/PackageManagerSettings.asset",
+            "sha256": "08e6f3fcf587e3003f4caf40c300489999292582c04e3459e218d32a6035f22a",
+            "sizeBytes": 985
+        },
+        {
+            "path": "ProjectSettings/Physics2DSettings.asset",
+            "sha256": "9b78fdd0bac0f486c052ca65ddc0e5022d322b12874931a49456d407c5bbfc00",
+            "sizeBytes": 1820
+        },
+        {
+            "path": "ProjectSettings/PresetManager.asset",
+            "sha256": "29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c",
+            "sizeBytes": 146
+        },
+        {
+            "path": "ProjectSettings/ProjectSettings.asset",
+            "sha256": "f34d79b4efa0cd373d3da752753707fb01a99d06ac8d15c0c93405bead5519d8",
+            "sizeBytes": 21723
+        },
+        {
+            "path": "ProjectSettings/ProjectVersion.txt",
+            "sha256": "c325261275ff230e74aed1bfad3dbbb3eeaac4d102c581798cbcc6637174592b",
+            "sizeBytes": 85
+        },
+        {
+            "path": "ProjectSettings/QualitySettings.asset",
+            "sha256": "18dbb68c886fd11c6632358cac0146207da18fd4df67288a4b5eff2b25362282",
+            "sizeBytes": 9988
+        },
+        {
+            "path": "ProjectSettings/SceneTemplateSettings.json",
+            "sha256": "bb9098b3bfcde78d93e264b96f7b77b5430e64e8c57a7aad7f5a5d9c3945e16a",
+            "sizeBytes": 3535
+        },
+        {
+            "path": "ProjectSettings/ShaderGraphSettings.asset",
+            "sha256": "f191da4e64b750c3fdb8a46a1a976554d14d4934845631e20e45f4e0c2a19667",
+            "sizeBytes": 525
+        },
+        {
+            "path": "ProjectSettings/TagManager.asset",
+            "sha256": "da4b5eefc927f8b91bcf9e56a186d2b852f49d9cbe91d466638d26c79d6a83ce",
+            "sizeBytes": 411
+        },
+        {
+            "path": "ProjectSettings/TimeManager.asset",
+            "sha256": "3396f52fdc16d445024e01d7a2d99db6f0a37569d1d73c0302e9ffb857d90287",
+            "sizeBytes": 305
+        },
+        {
+            "path": "ProjectSettings/URPProjectSettings.asset",
+            "sha256": "a3a626cb529ccfc0a82e388b8cd32bc60888f7226c33412fad3bc50aba802cd7",
+            "sizeBytes": 410
+        },
+        {
+            "path": "ProjectSettings/UnityConnectSettings.asset",
+            "sha256": "d6034acbef6c9e3179866486c31eab81fcbe5e7ed350ce71e0fa2b1449b77109",
+            "sizeBytes": 943
+        },
+        {
+            "path": "ProjectSettings/VFXManager.asset",
+            "sha256": "2973a6af930e142f62cde00076beda8a3cc3a66d9bfcde7a58ba7d4be2251c26",
+            "sizeBytes": 525
+        },
+        {
+            "path": "ProjectSettings/VersionControlSettings.asset",
+            "sha256": "e199cdfa6a8f2bf33cfd47e549198f13e3eb2a5099e908fdb4e0f14d939ccc6b",
+            "sizeBytes": 172
+        },
+        {
+            "path": "ProjectSettings/XRPackageSettings.asset",
+            "sha256": "4cbc8f79d73d844f75ebe7c4d9dead01e72bd68e8ed901e926c7e58dd41d56e5",
+            "sizeBytes": 73
+        },
+        {
+            "path": "README.md",
+            "sha256": "84a352cd877961f793df3514fbe50edf0378503fad3347c831ce8f1fb15df57f",
+            "sizeBytes": 1982
+        },
+        {
+            "path": "README.md.meta",
+            "sha256": "9b6a5a8b1ec9030290dfdbc35cb875dafc5bf80bad0bca497afb91ec05094435",
+            "sizeBytes": 158
+        },
+        {
+            "path": "Scripts.meta",
+            "sha256": "5342fca0f7d38ae716f7fea0d9c5b5fb84f64b50a59f22d2e7d19c714e247d35",
+            "sizeBytes": 172
+        }
+    ]
+}
