@@ -1,8 +1,8 @@
 {
     "manifestVersion": 1,
     "project": "CustomAssetProject",
-    "version": "0.0.5",
-    "generatedAt": "2026-12-27T14:07:49Z",
+    "version": "0.0.6",
+    "generatedAt": "2026-12-27T14:10:24Z",
     "files": [
         {
             "path": ".gitattributes",
@@ -365,6 +365,21 @@
             "sizeBytes": 86
         },
         {
+            "path": "Assets/Editor/Updater/NewFolder.meta",
+            "sha256": "77405b292237be59ab72c38979e8ff3cf7aece5b0f46c591d24631a8fec14166",
+            "sizeBytes": 172
+        },
+        {
+            "path": "Assets/Editor/Updater/NewFolder/NewItem.shader",
+            "sha256": "6850e037dd7d61ea43fd8f616bd7e22e18f93fa04d9d16bba9a2635c0c33f015",
+            "sizeBytes": 1344
+        },
+        {
+            "path": "Assets/Editor/Updater/NewFolder/NewItem.shader.meta",
+            "sha256": "fa9f75a0f76878154fb3d733be60b41b5d8ca933515e9b9cdec39263095e0e3f",
+            "sizeBytes": 204
+        },
+        {
             "path": "Assets/Editor/Updater/ProjectManifest.cs",
             "sha256": "e4004c2ec3f273fd9ab94350b0eca46a1e249ff6b3dec8c662084d0f46c77451",
             "sizeBytes": 217
@@ -396,8 +411,8 @@
         },
         {
             "path": "Assets/Editor/Updater/UpdateManifestComparer.cs",
-            "sha256": "4420050d0c8974a93013748a25fadf1ab7c52d5d3ad55aa3c54f02b3547efc86",
-            "sizeBytes": 65
+            "sha256": "682196178f52c2ad2ac9ed5a6dedefb9b96f6ab0c80d2ff22463725d7743c012",
+            "sizeBytes": 80
         },
         {
             "path": "Assets/Editor/Updater/UpdateManifestComparer.cs.meta",
@@ -433,16 +448,6 @@
             "path": "Assets/Editor/Updater/UpdateVersionChecker.cs.meta",
             "sha256": "2cc9ccb053332b34fbd159eac80849274e30400091fd4424f504036faa22a16e",
             "sizeBytes": 59
-        },
-        {
-            "path": "Assets/Editor/Updater/dummy.mat",
-            "sha256": "a5d8863f49ca6f17e5d040327151da134fdf6014ff354c46b81b7b34aa09b089",
-            "sizeBytes": 3662
-        },
-        {
-            "path": "Assets/Editor/Updater/dummy.mat.meta",
-            "sha256": "a3d04fe50fad93e80f5e28d23f27d7f502cbc1c5949ee301c3dea74dc0fda40c",
-            "sizeBytes": 188
         },
         {
             "path": "Assets/Editor/Welcome.cs",
