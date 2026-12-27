@@ -13,7 +13,7 @@ public static class UpdateInstaller
     private const string ManifestFileName = "update-manifest.json";
     private const string RemoteManifestUrl = RawFileBaseUrl + ManifestFileName;
 
-    [MenuItem("Tools/CustomAssetProject/Install Update")]
+    [MenuItem("Tools/BS Asset Project/Install Update")]
     public static async void InstallUpdateFromMenu()
     {
         var projectRoot = Directory.GetParent(Application.dataPath)?.FullName

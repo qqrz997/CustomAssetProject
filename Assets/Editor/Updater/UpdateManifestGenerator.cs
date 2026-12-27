@@ -8,6 +8,7 @@ using System.Security.Cryptography;
 using System.Text;
 using UnityEditor;
 using UnityEngine;
+using Debug = UnityEngine.Debug;
 
 public class UpdateManifestGenerator : EditorWindow
 {
@@ -15,7 +16,7 @@ public class UpdateManifestGenerator : EditorWindow
 
     private string version = "1.0.0";
 
-    [MenuItem("Tools/CustomAssetProject/Generate Update Manifest")]
+    [MenuItem("Tools/BS Asset Project/Generate Update Manifest")]
     public static void OpenWindow()
     {
         GetWindow<UpdateManifestGenerator>("Manifest Generator");
@@ -23,27 +24,9 @@ public class UpdateManifestGenerator : EditorWindow
 
     private void OnGUI()
     {
-        GUILayout.Space(10);
+        version = EditorGUILayout.TextField("Project Version", version);
 
-        EditorGUILayout.LabelField(
-            "Update Manifest Generator",
-            EditorStyles.boldLabel
-        );
-
-        EditorGUILayout.HelpBox(
-            "Generates a manifest of Git-tracked project files, " +
-            "including their SHA-256 hashes.",
-            MessageType.Info
-        );
-
-        GUILayout.Space(10);
-
-        version = EditorGUILayout.TextField(
-            "Project Version",
-            version
-        );
-
-        GUILayout.Space(15);
+        GUILayout.Space(5);
 
         if (GUILayout.Button("Generate Manifest", GUILayout.Height(35)))
         {
@@ -62,7 +45,9 @@ public class UpdateManifestGenerator : EditorWindow
             return;
         }
 
-        var projectRoot = Directory.GetParent(Application.dataPath).FullName;
+        var projectRoot = Directory.GetParent(Application.dataPath)?.FullName
+                          ?? throw new("Couldn't get project directory");
+        
         var outputPath = Path.Combine(projectRoot, ManifestFileName);
 
         if (File.Exists(outputPath))
@@ -79,64 +64,40 @@ public class UpdateManifestGenerator : EditorWindow
 
         try
         {
-            // Get all files tracked by Git.
-            var gitOutput = RunGit(
-                projectRoot,
-                "ls-files -z"
-            );
-
-            var trackedFiles = gitOutput
-                .Split(new[] { '\0' },
-                    StringSplitOptions.RemoveEmptyEntries);
-
+            // Get all files tracked by Git
+            var gitOutput = RunGit(projectRoot, "ls-files -z");
+            var trackedFiles = gitOutput.Split(new[] { '\0' }, StringSplitOptions.RemoveEmptyEntries);
             var files = new List<ManifestFile>();
 
             foreach (var relativePath in trackedFiles)
             {
-                // The manifest must not contain itself.
-                if (relativePath == ManifestFileName)
-                    continue;
-
-                if (IsExcluded(relativePath))
-                    continue;
+                // The manifest must not contain itself
+                if (relativePath == ManifestFileName) continue;
+                if (IsExcluded(relativePath)) continue;
 
                 var fullPath = Path.GetFullPath(
-                    Path.Combine(
-                        projectRoot,
-                        relativePath.Replace(
-                            '/',
-                            Path.DirectorySeparatorChar
-                        )
-                    )
-                );
+                    Path.Combine(projectRoot, relativePath.Replace('/', Path.DirectorySeparatorChar)));
 
-                // Prevent paths escaping the project directory.
-                var rootPrefix = Path.GetFullPath(projectRoot)
-                                     .TrimEnd(Path.DirectorySeparatorChar)
-                                 + Path.DirectorySeparatorChar;
+                // Prevent paths escaping the project directory
+                var rootPrefix = Path
+                    .GetFullPath(projectRoot)
+                    .TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar;
 
-                if (!fullPath.StartsWith(
-                    rootPrefix,
-                    StringComparison.OrdinalIgnoreCase))
+                if (!fullPath.StartsWith(rootPrefix, StringComparison.OrdinalIgnoreCase))
                 {
-                    throw new(
-                        "Invalid file path: " + relativePath
-                    );
+                    throw new("Invalid file path: " + relativePath);
                 }
 
-                // A tracked file should exist.
+                // A tracked file should exist
                 if (!File.Exists(fullPath))
                 {
-                    throw new(
-                        "Tracked file is missing: " + relativePath
-                    );
+                    throw new("Tracked file is missing: " + relativePath);
                 }
 
                 // Read the committed version directly from Git
                 var committedBytes = RunGitBytes(
                     projectRoot,
-                    "cat-file blob " + QuoteGitArgument("HEAD:" + relativePath)
-                );
+                    $"cat-file blob {QuoteGitArgument($"HEAD:{relativePath}")}");
 
                 files.Add(new()
                 {
@@ -146,10 +107,8 @@ public class UpdateManifestGenerator : EditorWindow
                 });
             }
 
-            // Ensure deterministic ordering.
-            files = files
-                .OrderBy(f => f.path, StringComparer.Ordinal)
-                .ToList();
+            // Ensure deterministic ordering
+            files = files.OrderBy(f => f.path, StringComparer.Ordinal).ToList();
 
             var manifest = new ProjectManifest
             {
@@ -158,45 +117,28 @@ public class UpdateManifestGenerator : EditorWindow
                 version = version,
                 generatedAt = DateTime.UtcNow.ToString(
                     "yyyy-MM-dd'T'HH:mm:ss'Z'",
-                    CultureInfo.InvariantCulture
-                ),
+                    CultureInfo.InvariantCulture),
                 files = files.ToArray()
             };
 
-            var json = JsonUtility.ToJson(
-                manifest,
-                true
-            );
+            var json = JsonUtility.ToJson(manifest);
 
-            File.WriteAllText(
-                outputPath,
-                json,
-                new UTF8Encoding(false)
-            );
+            File.WriteAllText(outputPath, json, new UTF8Encoding(false));
 
             EditorUtility.DisplayDialog(
                 "Manifest Generated",
                 "Successfully generated update manifest.\n\n" +
-                "Version: " + version + "\n" +
-                "Files included: " + files.Count + "\n\n" +
-                "Location:\n" + outputPath,
+                $"Version: {version}\nFiles included: {files.Count}\n\n" +
+                $"Location:\n{outputPath}",
                 "OK"
             );
 
-            UnityEngine.Debug.Log(
-                "[UpdateManifestGenerator] Generated manifest with " +
-                files.Count + " files."
-            );
+            Debug.Log($"[UpdateManifestGenerator] Generated manifest with {files.Count} files.");
         }
         catch (Exception exception)
         {
-            UnityEngine.Debug.LogException(exception);
-
-            EditorUtility.DisplayDialog(
-                "Manifest Generation Failed",
-                exception.Message,
-                "OK"
-            );
+            Debug.LogException(exception);
+            EditorUtility.DisplayDialog("Manifest Generation Failed", exception.Message, "OK");
         }
     }
 
@@ -205,15 +147,11 @@ public class UpdateManifestGenerator : EditorWindow
         using var sha256 = SHA256.Create();
         var hash = sha256.ComputeHash(data);
 
-        return BitConverter.ToString(hash)
-            .Replace("-", "")
-            .ToLowerInvariant();
+        return BitConverter.ToString(hash).Replace("-", "").ToLowerInvariant();
     }
     
     
-    private static byte[] RunGitBytes(
-        string workingDirectory,
-        string arguments)
+    private static byte[] RunGitBytes(string workingDirectory, string arguments)
     {
         var startInfo = new ProcessStartInfo
         {
@@ -237,32 +175,18 @@ public class UpdateManifestGenerator : EditorWindow
 
         process.WaitForExit();
 
-        if (process.ExitCode != 0)
-        {
-            throw new(
-                "Git returned an error:\n" + error
-            );
-        }
-
-        return memoryStream.ToArray();
+        return process.ExitCode == 0 ? memoryStream.ToArray() : throw new("Git returned an error:\n" + error);
     }
 
-    private static string QuoteGitArgument(string value)
-    {
-        return "\"" + value.Replace("\\", "\\\\")
-            .Replace("\"", "\\\"") + "\"";
-    }
+    private static string QuoteGitArgument(string value) => 
+        $"\"{value.Replace("\\", @"\\").Replace("\"", "\\\"")}\"";
 
-    private static string RunGit(
-        string workingDirectory,
-        string arguments)
+    private static string RunGit(string workingDirectory, string arguments)
     {
         var startInfo = new ProcessStartInfo
         {
             FileName = "git",
-            Arguments = "-C \"" +
-                workingDirectory.Replace("\"", "\\\"") +
-                "\" " + arguments,
+            Arguments = $"-C \"{workingDirectory.Replace("\"", "\\\"")}\" {arguments}",
             WorkingDirectory = workingDirectory,
             UseShellExecute = false,
             RedirectStandardOutput = true,
@@ -271,25 +195,15 @@ public class UpdateManifestGenerator : EditorWindow
             StandardOutputEncoding = Encoding.UTF8
         };
 
-        using (var process = Process.Start(startInfo))
-        {
-            if (process == null)
-                throw new("Could not start Git.");
+        using var process = Process.Start(startInfo);
+        if (process == null) throw new("Could not start Git.");
 
-            var output = process.StandardOutput.ReadToEnd();
-            var error = process.StandardError.ReadToEnd();
+        var output = process.StandardOutput.ReadToEnd();
+        var error = process.StandardError.ReadToEnd();
 
-            process.WaitForExit();
+        process.WaitForExit();
 
-            if (process.ExitCode != 0)
-            {
-                throw new(
-                    "Git returned an error:\n" + error
-                );
-            }
-
-            return output;
-        }
+        return process.ExitCode == 0 ? output : throw new("Git returned an error:\n" + error);
     }
 
     private static bool IsExcluded(string path)
@@ -307,10 +221,7 @@ public class UpdateManifestGenerator : EditorWindow
 
         var firstDirectory = path.Split('/')[0];
 
-        return excludedDirectories.Contains(
-            firstDirectory,
-            StringComparer.OrdinalIgnoreCase
-        );
+        return excludedDirectories.Contains(firstDirectory, StringComparer.OrdinalIgnoreCase);
     }
 
     private static bool IsValidVersion(string value) =>
