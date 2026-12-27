@@ -19,29 +19,6 @@ public static class UpdateInstaller
 
     private const string ManifestFileName = "update-manifest.json";
 
-    private class Manifest
-    {
-        public int manifestVersion;
-        public string project;
-        public string version;
-        public string generatedAt;
-        public ManifestFile[] files;
-    }
-
-    private class ManifestFile
-    {
-        public string path;
-        public string sha256;
-        public long sizeBytes;
-    }
-
-    private class DownloadItem
-    {
-        public string path;
-        public string url;
-        public string expectedHash;
-    }
-
     [MenuItem("Tools/CustomAssetProject/Install Update")]
     public static async void InstallUpdateFromMenu()
     {
@@ -60,8 +37,8 @@ public static class UpdateInstaller
         try
         {
             string localJson = File.ReadAllText(localManifestPath);
-            Manifest localManifest =
-                JsonUtility.FromJson<Manifest>(localJson);
+            ProjectManifest localManifest =
+                JsonUtility.FromJson<ProjectManifest>(localJson);
 
             ValidateManifest(localManifest);
 
@@ -74,8 +51,8 @@ public static class UpdateInstaller
             string remoteJson =
                 await DownloadText(RemoteManifestUrl);
 
-            Manifest remoteManifest =
-                JsonUtility.FromJson<Manifest>(remoteJson);
+            ProjectManifest remoteManifest =
+                JsonUtility.FromJson<ProjectManifest>(remoteJson);
 
             ValidateManifest(remoteManifest);
 
@@ -221,8 +198,8 @@ public static class UpdateInstaller
 
     private static List<DownloadItem> BuildDownloadList(
         string projectRoot,
-        Manifest localManifest,
-        Manifest remoteManifest)
+        ProjectManifest localManifest,
+        ProjectManifest remoteManifest)
     {
         Dictionary<string, ManifestFile> oldFiles =
             BuildDictionary(localManifest);
@@ -290,8 +267,8 @@ public static class UpdateInstaller
 
     private static List<string> BuildDeletionList(
         string projectRoot,
-        Manifest localManifest,
-        Manifest remoteManifest)
+        ProjectManifest localManifest,
+        ProjectManifest remoteManifest)
     {
         Dictionary<string, ManifestFile> oldFiles =
             BuildDictionary(localManifest);
@@ -330,7 +307,7 @@ public static class UpdateInstaller
     }
 
     private static Dictionary<string, ManifestFile> BuildDictionary(
-        Manifest manifest)
+        ProjectManifest manifest)
     {
         Dictionary<string, ManifestFile> result =
             new Dictionary<string, ManifestFile>(
@@ -370,7 +347,7 @@ public static class UpdateInstaller
         return result;
     }
 
-    private static void ValidateManifest(Manifest manifest)
+    private static void ValidateManifest(ProjectManifest manifest)
     {
         if (manifest == null ||
             manifest.manifestVersion != 1 ||
