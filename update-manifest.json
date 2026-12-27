@@ -1,8 +1,8 @@
 {
     "manifestVersion": 1,
     "project": "CustomAssetProject",
-    "version": "0.0.2",
-    "generatedAt": "2026-12-27T11:35:29Z",
+    "version": "0.0.2.1",
+    "generatedAt": "2026-12-27T13:19:47Z",
     "files": [
         {
             "path": ".gitattributes",
@@ -56,8 +56,8 @@
         },
         {
             "path": "Assets/Editor/BeatSaberLauncher.cs.meta",
-            "sha256": "068071cd378a30a3f6165e8b2533747a4c585d9d393c2ea9d585c32ccefd34be",
-            "sizeBytes": 86
+            "sha256": "c97e211f79206f260c1663ff92851a91262babadb341af3b5c6e1719f68e0722",
+            "sizeBytes": 59
         },
         {
             "path": "Assets/Editor/Common.meta",
@@ -365,6 +365,31 @@
             "sizeBytes": 88
         },
         {
+            "path": "Assets/Editor/Updater/UpdateInstallationAuditor.cs",
+            "sha256": "8045bec0c3724c3127d0f512654bfb5dd75b029c5b4695691078ef45a8b6b6d8",
+            "sizeBytes": 9334
+        },
+        {
+            "path": "Assets/Editor/Updater/UpdateInstallationAuditor.cs.meta",
+            "sha256": "d0abae4696d890a204d8b444eaa4d1f1b5a740b5908ec852447c1aadcbacd04d",
+            "sizeBytes": 59
+        },
+        {
+            "path": "Assets/Editor/Updater/UpdateInstaller.cs",
+            "sha256": "ac3f96ac0b163d20bc843cb8405ab54fceb8c7877f40669d67db07598a2048ba",
+            "sizeBytes": 15417
+        },
+        {
+            "path": "Assets/Editor/Updater/UpdateInstaller.cs.meta",
+            "sha256": "60c47e845d8de08f0eb8be767195f0e1478b5495cfa47909f218c7f33186ad01",
+            "sizeBytes": 59
+        },
+        {
+            "path": "Assets/Editor/Updater/UpdateManifestComparer.cs",
+            "sha256": "5950d99ad8ed3c749223a04f0c2ef0cb5990a0e0a3958c6b0235ba15f4569d29",
+            "sizeBytes": 71
+        },
+        {
             "path": "Assets/Editor/Updater/UpdateManifestComparer.cs.meta",
             "sha256": "4f7ca8faf458df94f0aebdbd8030681f9d8f5bebf5b36d6f71cb46a7b5b14d29",
             "sizeBytes": 59
@@ -378,6 +403,16 @@
             "path": "Assets/Editor/Updater/UpdateManifestGenerator.cs.meta",
             "sha256": "06be4c28a7e7664f7268f0f4c58c593fcc2d35e9e6613e8c78100695c087a4b3",
             "sizeBytes": 60
+        },
+        {
+            "path": "Assets/Editor/Updater/UpdatePlanBuilder.cs",
+            "sha256": "20d396ba44fce1d871ad0e4b3bfc6e48e0c86049e3410fc8cc3ad60f8718ead6",
+            "sizeBytes": 18655
+        },
+        {
+            "path": "Assets/Editor/Updater/UpdatePlanBuilder.cs.meta",
+            "sha256": "2b5fc68f9169a28299c586bd1f1c1c9dee4c1335a0741b625a1c9dc4349ecd16",
+            "sizeBytes": 59
         },
         {
             "path": "Assets/Editor/Updater/UpdateVersionChecker.cs",
