@@ -2,8 +2,6 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
-using System.Security.Cryptography;
-using System.Text;
 using System.Threading.Tasks;
 using UnityEditor;
 using UnityEngine;
@@ -43,8 +41,11 @@ public static class UpdateInstaller
 
             remoteManifest.ThrowIfInvalid();
 
-            var downloads = BuildDownloadList(projectRoot, localManifest, remoteManifest);
-            var deletions = BuildDeletionList(projectRoot, localManifest, remoteManifest);
+            var oldFiles = localManifest.BuildDictionary();
+            var newFiles = remoteManifest.BuildDictionary();
+            
+            var downloads = BuildDownloadList(projectRoot, oldFiles, newFiles);
+            var deletions = BuildDeletionList(projectRoot, oldFiles, newFiles);
 
             if (downloads.Count == 0 && deletions.Count == 0)
             {
@@ -54,14 +55,14 @@ public static class UpdateInstaller
             }
 
             if (!EditorUtility.DisplayDialog(
-                    "Install Update",
-                    $"Installed version: {localManifest.version}\n" +
-                    $"New version: {remoteManifest.version}\n\n" +
-                    $"Files to download: {downloads.Count}\n" +
-                    $"Files to delete: {deletions.Count}\n\n" +
-                    "Continue with the update?",
-                    "Install",
-                    "Cancel"))
+                "Install Update",
+                $"Installed version: {localManifest.version}\n" +
+                $"New version: {remoteManifest.version}\n\n" +
+                $"Files to download: {downloads.Count}\n" +
+                $"Files to delete: {deletions.Count}\n\n" +
+                "Continue with the update?",
+                "Install",
+                "Cancel"))
             {
                 EditorUtility.ClearProgressBar();
                 return;
@@ -152,11 +153,9 @@ public static class UpdateInstaller
     }
 
     private static List<DownloadItem> BuildDownloadList(string projectRoot,
-        ProjectManifest localManifest,
-        ProjectManifest remoteManifest)
+        Dictionary<string, ManifestFile> oldFiles,
+        Dictionary<string, ManifestFile> newFiles)
     {
-        var oldFiles = localManifest.BuildDictionary();
-        var newFiles = remoteManifest.BuildDictionary();
         var result = new List<DownloadItem>();
 
         foreach (var (relativePath, remoteFile) in newFiles)
@@ -203,11 +202,9 @@ public static class UpdateInstaller
     }
 
     private static List<string> BuildDeletionList(string projectRoot,
-        ProjectManifest localManifest,
-        ProjectManifest remoteManifest)
+        Dictionary<string, ManifestFile> oldFiles,
+        Dictionary<string, ManifestFile> newFiles)
     {
-        var oldFiles = localManifest.BuildDictionary();
-        var newFiles = remoteManifest.BuildDictionary();
         var result = new List<string>();
 
         foreach (var (relativePath, value) in oldFiles)
