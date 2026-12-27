@@ -14,7 +14,7 @@ public static class UpdateInstaller
     private const string RemoteManifestUrl = RawFileBaseUrl + ManifestFileName;
 
     [MenuItem("Tools/BS Asset Project/Install Update")]
-    public static async void InstallUpdateFromMenu()
+    public static async void InstallUpdate()
     {
         var projectRoot = Directory.GetParent(Application.dataPath)?.FullName
             ?? throw new("Couldn't get project directory");
@@ -152,6 +152,50 @@ public static class UpdateInstaller
         }
     }
 
+    public static async Task<UpdateCheckResult> CheckForUpdateAsync()
+    {
+        try
+        {
+            var projectRoot = Directory.GetParent(Application.dataPath)?.FullName 
+                              ?? throw new("Couldn't get project directory");
+
+            var localManifestPath = Path.Combine(projectRoot, ManifestFileName);
+
+            if (!File.Exists(localManifestPath))
+            {
+                throw new("Installed manifest not found.");
+            }
+
+            var localJson = await File.ReadAllTextAsync(localManifestPath);
+            var localManifest = JsonUtility.FromJson<ProjectManifest>(localJson);
+            localManifest.ThrowIfInvalid();
+
+            var remoteJson = await DownloadText(RemoteManifestUrl);
+            var remoteManifest = JsonUtility.FromJson<ProjectManifest>(remoteJson);
+            remoteManifest.ThrowIfInvalid();
+            
+            if (!Version.TryParse(localManifest.version, out var localVersion) 
+                || !Version.TryParse(remoteManifest.version, out var remoteVersion))
+            {
+                throw new("Could not compare project versions.");
+            }
+
+            return new()
+            {
+                success = true,
+                updateAvailable = remoteVersion > localVersion
+            };
+        }
+        catch (Exception exception)
+        {
+            Debug.LogError($"Problem encountered when trying to check for updates:\n{exception}");
+            return new()
+            {
+                success = false
+            };
+        }
+    }
+    
     private static List<DownloadItem> BuildDownloadList(string projectRoot,
         Dictionary<string, ManifestFile> oldFiles,
         Dictionary<string, ManifestFile> newFiles)
