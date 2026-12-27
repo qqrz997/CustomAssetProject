@@ -1,8 +1,8 @@
 {
     "manifestVersion": 1,
     "project": "CustomAssetProject",
-    "version": "0.0.1",
-    "generatedAt": "2026-12-27T11:22:29Z",
+    "version": "0.0.2",
+    "generatedAt": "2026-12-27T11:35:29Z",
     "files": [
         {
             "path": ".gitattributes",
@@ -341,8 +341,8 @@
         },
         {
             "path": "Assets/Editor/Updater.meta",
-            "sha256": "9b47529c23a7d416f6d72ade04b4aadca7f00cb6cfeeeba8dcffeaa6620aeb74",
-            "sizeBytes": 172
+            "sha256": "cbd4c00ac95113478a83740d4f054f2de359c4270442231ce161846c8c930926",
+            "sizeBytes": 180
         },
         {
             "path": "Assets/Editor/Updater/ManifestFile.cs",
@@ -351,8 +351,8 @@
         },
         {
             "path": "Assets/Editor/Updater/ManifestFile.cs.meta",
-            "sha256": "7788e0b233f632db475775776d01625d0328af90f17381fc7bdf3284a0c147cb",
-            "sizeBytes": 86
+            "sha256": "7c762a7d142d37f1fd9b98f1915d6df18177542e57695233b3ec7f620daaafd8",
+            "sizeBytes": 88
         },
         {
             "path": "Assets/Editor/Updater/ProjectManifest.cs",
@@ -361,8 +361,8 @@
         },
         {
             "path": "Assets/Editor/Updater/ProjectManifest.cs.meta",
-            "sha256": "f638abaa1a56d7ab12fd00b0a59a2cb1f0f3f5e93cdc3fb247e68f2dcbc867d0",
-            "sizeBytes": 86
+            "sha256": "ddabd58e57d182e0ee14587989c7e92161f74aa6f356674ad2653244c42753bd",
+            "sizeBytes": 88
         },
         {
             "path": "Assets/Editor/Updater/UpdateManifestComparer.cs.meta",
@@ -376,8 +376,8 @@
         },
         {
             "path": "Assets/Editor/Updater/UpdateManifestGenerator.cs.meta",
-            "sha256": "d6c677480a1750bb921e017f5eb617a2eaf7cc93e3ff1341cdab120a7376b264",
-            "sizeBytes": 59
+            "sha256": "06be4c28a7e7664f7268f0f4c58c593fcc2d35e9e6613e8c78100695c087a4b3",
+            "sizeBytes": 60
         },
         {
             "path": "Assets/Editor/Updater/UpdateVersionChecker.cs",
@@ -386,8 +386,8 @@
         },
         {
             "path": "Assets/Editor/Updater/UpdateVersionChecker.cs.meta",
-            "sha256": "2cc9ccb053332b34fbd159eac80849274e30400091fd4424f504036faa22a16e",
-            "sizeBytes": 59
+            "sha256": "77337e4e877faa91cf1f55aa94be269a6779bd658fb9047e99d2818f5a26f729",
+            "sizeBytes": 60
         },
         {
             "path": "Assets/Editor/Welcome.cs",
@@ -416,8 +416,8 @@
         },
         {
             "path": "Assets/Scenes/Notes.unity",
-            "sha256": "28529bf5e8f6177d57b392272791a42185d248d56babf3539cd27c56225eb724",
-            "sizeBytes": 25714
+            "sha256": "38ff61b2789dd3d9e7504ff08dfb3fb116c2802fe7ef995626e5259147103753",
+            "sizeBytes": 33788
         },
         {
             "path": "Assets/Scenes/Notes.unity.meta",
@@ -426,8 +426,8 @@
         },
         {
             "path": "Assets/Scenes/Sabers.unity",
-            "sha256": "692360b8ad5384616330521dadac7384638533a07b8488dd7826a4fae7c25197",
-            "sizeBytes": 20902
+            "sha256": "a4ad11b3dbd5102b40b75fc2568b92f8764174d6ff8390ed0bed70f7cf681be9",
+            "sizeBytes": 11790
         },
         {
             "path": "Assets/Scenes/Sabers.unity.meta",
