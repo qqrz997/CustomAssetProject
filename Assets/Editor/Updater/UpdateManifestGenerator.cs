@@ -132,11 +132,17 @@ public class UpdateManifestGenerator : EditorWindow
                     );
                 }
 
+                // Read the committed version directly from Git
+                var committedBytes = RunGitBytes(
+                    projectRoot,
+                    "cat-file blob " + QuoteGitArgument("HEAD:" + relativePath)
+                );
+
                 files.Add(new()
                 {
                     path = relativePath.Replace('\\', '/'),
-                    sha256 = CalculateSHA256(fullPath),
-                    sizeBytes = new FileInfo(fullPath).Length
+                    sha256 = CalculateSHA256(committedBytes),
+                    sizeBytes = committedBytes.Length
                 });
             }
 
@@ -194,17 +200,57 @@ public class UpdateManifestGenerator : EditorWindow
         }
     }
 
-    private static string CalculateSHA256(string filePath)
+    private static string CalculateSHA256(byte[] data)
     {
-        using (var sha256 = SHA256.Create())
-        using (var stream = File.OpenRead(filePath))
-        {
-            var hash = sha256.ComputeHash(stream);
+        using var sha256 = SHA256.Create();
+        var hash = sha256.ComputeHash(data);
 
-            return BitConverter.ToString(hash)
-                .Replace("-", "")
-                .ToLowerInvariant();
+        return BitConverter.ToString(hash)
+            .Replace("-", "")
+            .ToLowerInvariant();
+    }
+    
+    
+    private static byte[] RunGitBytes(
+        string workingDirectory,
+        string arguments)
+    {
+        var startInfo = new ProcessStartInfo
+        {
+            FileName = "git",
+            Arguments = "-C " + QuoteGitArgument(workingDirectory) +
+                        " " + arguments,
+            WorkingDirectory = workingDirectory,
+            UseShellExecute = false,
+            RedirectStandardOutput = true,
+            RedirectStandardError = true,
+            CreateNoWindow = true
+        };
+
+        using var process = Process.Start(startInfo);
+        if (process == null) throw new("Could not start Git.");
+
+        using var memoryStream = new MemoryStream();
+        process.StandardOutput.BaseStream.CopyTo(memoryStream);
+
+        var error = process.StandardError.ReadToEnd();
+
+        process.WaitForExit();
+
+        if (process.ExitCode != 0)
+        {
+            throw new(
+                "Git returned an error:\n" + error
+            );
         }
+
+        return memoryStream.ToArray();
+    }
+
+    private static string QuoteGitArgument(string value)
+    {
+        return "\"" + value.Replace("\\", "\\\\")
+            .Replace("\"", "\\\"") + "\"";
     }
 
     private static string RunGit(
