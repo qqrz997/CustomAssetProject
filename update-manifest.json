@@ -1,8 +1,8 @@
 {
     "manifestVersion": 1,
     "project": "CustomAssetProject",
-    "version": "0.0.4",
-    "generatedAt": "2026-12-27T13:55:33Z",
+    "version": "0.0.5",
+    "generatedAt": "2026-12-27T14:07:49Z",
     "files": [
         {
             "path": ".gitattributes",
@@ -11,8 +11,8 @@
         },
         {
             "path": ".gitignore",
-            "sha256": "7e23358cf152e4bf23c4453f315179a7288f333a89e556857cd76f0bf64d4760",
-            "sizeBytes": 3851
+            "sha256": "df3a6975944c5c85830b4d7429e98b8c649b537f9850375af7193af8e5f53b56",
+            "sizeBytes": 3705
         },
         {
             "path": "Assemblies.meta",
@@ -51,8 +51,8 @@
         },
         {
             "path": "Assets/Editor/BeatSaberLauncher.cs",
-            "sha256": "8716c616a478d405e005b91f7363c6f60fb96cd72e7cdfb1bcdf2355fe64781b",
-            "sizeBytes": 2679
+            "sha256": "37d46802b44c1632c4fc62209c82307ad34d64db72af8a9ccfd2e318dae20fe7",
+            "sizeBytes": 2593
         },
         {
             "path": "Assets/Editor/BeatSaberLauncher.cs.meta",
@@ -66,8 +66,8 @@
         },
         {
             "path": "Assets/Editor/Common/ModelExporter.cs",
-            "sha256": "9b61fd7f2d5c64e689438eaf5eec34603d87f1007cd6406487d7571b0d4b3086",
-            "sizeBytes": 7469
+            "sha256": "6ec976747382d3dae4531f0795350019733081c666629e93fe09820cc5304ab5",
+            "sizeBytes": 7291
         },
         {
             "path": "Assets/Editor/Common/ModelExporter.cs.meta",
@@ -86,8 +86,8 @@
         },
         {
             "path": "Assets/Editor/Common/ValidationMessage.cs",
-            "sha256": "d5a20da74b8a504e2d3f075410cddfd953b23a7a17e07647593c155bc1672aaa",
-            "sizeBytes": 932
+            "sha256": "b114ef44ef4bf4f2b8461d148ff5847f06919b15b2fb978131d86cf382468b66",
+            "sizeBytes": 901
         },
         {
             "path": "Assets/Editor/Common/ValidationMessage.cs.meta",
@@ -101,8 +101,8 @@
         },
         {
             "path": "Assets/Editor/Extensions/GameObjectExtensions.cs",
-            "sha256": "151da987ad8e9c4e1ac349add3f28992dd1badc568996b149df7af6e61ed543f",
-            "sizeBytes": 394
+            "sha256": "cf5fb31833a7f770cfd822c339a094bc2e5489c575ee47c248383b0ef6b90949",
+            "sizeBytes": 381
         },
         {
             "path": "Assets/Editor/Extensions/GameObjectExtensions.cs.meta",
@@ -111,8 +111,8 @@
         },
         {
             "path": "Assets/Editor/Extensions/ProjectSettingsExtensions.cs",
-            "sha256": "56f8ea2a326351cdcf83876506ee934609042128679aa247776f2513f67acd38",
-            "sizeBytes": 747
+            "sha256": "4ad7dbda7840be473338b8dbbe1c7e372ceff314f4ed714e8bc4e785f0a81692",
+            "sizeBytes": 729
         },
         {
             "path": "Assets/Editor/Extensions/ProjectSettingsExtensions.cs.meta",
@@ -121,8 +121,8 @@
         },
         {
             "path": "Assets/Editor/Extensions/ReflectionUtil.cs",
-            "sha256": "ac07cefe4df95b8efd6f9a940db71c694d1c781deb7a827ad78e5a971edadc2e",
-            "sizeBytes": 441
+            "sha256": "7f04186f0ff4cf455564b438285678f97c8d331b939e0e8a6dc6673e840b545e",
+            "sizeBytes": 428
         },
         {
             "path": "Assets/Editor/Extensions/ReflectionUtil.cs.meta",
@@ -136,8 +136,8 @@
         },
         {
             "path": "Assets/Editor/Inspector/OptionalPropertyDrawer.cs",
-            "sha256": "72818d3436f3b1bbe11a15bb2a7072f874863bd4adec95b2d9a5847bcd3df6f0",
-            "sizeBytes": 607
+            "sha256": "fedc9291034ead0244081cca0cbfa6f47b3a19739c8e24e51798e2e7e403e3a6",
+            "sizeBytes": 589
         },
         {
             "path": "Assets/Editor/Inspector/OptionalPropertyDrawer.cs.meta",
@@ -146,8 +146,8 @@
         },
         {
             "path": "Assets/Editor/Inspector/TrailColorerDrawer.cs",
-            "sha256": "8e4bfb34a166b6fbfaf97d5982d3c26a7890f264a27e22530cb3d162d28b3369",
-            "sizeBytes": 2713
+            "sha256": "e895cacd03ad0d67ac5e1843b3773c7c2ac9fd87274fd63b803badd82d1e2836",
+            "sizeBytes": 2644
         },
         {
             "path": "Assets/Editor/Inspector/TrailColorerDrawer.cs.meta",
@@ -156,8 +156,8 @@
         },
         {
             "path": "Assets/Editor/MaterialColorerPreviewer.cs",
-            "sha256": "89c500c4c80e0e49c1d1e600103eac84c2ce50f1292a6e5279e08e2bbfc89f35",
-            "sizeBytes": 1051
+            "sha256": "3ca75883facbb2dcf455a21e941cae17d5654b9f8c8ff50358d258fd484eb2ca",
+            "sizeBytes": 1019
         },
         {
             "path": "Assets/Editor/MaterialColorerPreviewer.cs.meta",
@@ -166,8 +166,8 @@
         },
         {
             "path": "Assets/Editor/ModelExporterWindow.cs",
-            "sha256": "76b3f0c28586551459d4923d344cdbb9eccc5e46e898f0a3e17a6bef0eacf985",
-            "sizeBytes": 3748
+            "sha256": "266a8c22184dc0b97ccf34527bbcdeff8b5c11eb3770cad5ce17933500e436a5",
+            "sizeBytes": 3641
         },
         {
             "path": "Assets/Editor/ModelExporterWindow.cs.meta",
@@ -181,8 +181,8 @@
         },
         {
             "path": "Assets/Editor/Models/AssetMetadata.cs",
-            "sha256": "c829f8d42fb25a7df5d7cfb7dd9c83e3487ef1bd19f50cd226adea19b93a9a4c",
-            "sizeBytes": 216
+            "sha256": "33570500707dd744bfa3cc57390587bc70487fa459f1b41e2eeb937fe74a0e61",
+            "sizeBytes": 205
         },
         {
             "path": "Assets/Editor/Models/AssetMetadata.cs.meta",
@@ -191,8 +191,8 @@
         },
         {
             "path": "Assets/Editor/Models/AssetModel.cs",
-            "sha256": "a5732c1c35cfd1b7256856088ae9473816caaaf8406025becbabfb8fd06a0261",
-            "sizeBytes": 624
+            "sha256": "f6f6ec91894eca0496aed094dc75aecc88c89748af5f81c2d48a4fec36a7033c",
+            "sizeBytes": 601
         },
         {
             "path": "Assets/Editor/Models/AssetModel.cs.meta",
@@ -201,8 +201,8 @@
         },
         {
             "path": "Assets/Editor/Models/AssetPlatform.cs",
-            "sha256": "c1882715fd3ad2576612875f0e82a009c97be7633031820224dbab1c0956b736",
-            "sizeBytes": 93
+            "sha256": "7a4928db805f4900f435f4be718d3bdbe52853ca316ce9d0efd4a011b9550195",
+            "sizeBytes": 87
         },
         {
             "path": "Assets/Editor/Models/AssetPlatform.cs.meta",
@@ -211,8 +211,8 @@
         },
         {
             "path": "Assets/Editor/Models/ExportableNote.cs",
-            "sha256": "9e9c3d3b39a6a6591ee51b8a396cac9d3d1add7d3ff1ebaf3afe9c20bdf49295",
-            "sizeBytes": 1265
+            "sha256": "b5c7eb73218f0791e9c375dc80c9812145496b4cd5e3f6a5a67601e40ee5dfdc",
+            "sizeBytes": 1225
         },
         {
             "path": "Assets/Editor/Models/ExportableNote.cs.meta",
@@ -221,8 +221,8 @@
         },
         {
             "path": "Assets/Editor/Models/ExportableSaber.cs",
-            "sha256": "4ec5933b055aad7e24219ae926b960203c6065043c3c123871f5ee6126cae937",
-            "sizeBytes": 2990
+            "sha256": "e538cfc3e0c18abbf01ffc498dcd1ff37049408be7eeb90aa3473dfff0d4757e",
+            "sizeBytes": 2923
         },
         {
             "path": "Assets/Editor/Models/ExportableSaber.cs.meta",
@@ -231,8 +231,8 @@
         },
         {
             "path": "Assets/Editor/Models/IExportableAsset.cs",
-            "sha256": "0362be441be808442538f8d4c17ea796144b6ca6ec4504fb61397d141fe02e32",
-            "sizeBytes": 589
+            "sha256": "308a4592401a10e72d6935c139731152b8e6cf705e5eefaff146342460ae91fe",
+            "sizeBytes": 565
         },
         {
             "path": "Assets/Editor/Models/IExportableAsset.cs.meta",
@@ -241,8 +241,8 @@
         },
         {
             "path": "Assets/Editor/Models/MockColorScheme.cs",
-            "sha256": "18a23238f64c529edc25f9c535448179b405252436630b98e12fbe249d4c5103",
-            "sizeBytes": 1669
+            "sha256": "ab65bf3292cef8957f79e80019d54030bd18f12109cee77a8968c824e3bd5cdb",
+            "sizeBytes": 1627
         },
         {
             "path": "Assets/Editor/Models/MockColorScheme.cs.meta",
@@ -251,8 +251,8 @@
         },
         {
             "path": "Assets/Editor/Models/SaberInfo.cs",
-            "sha256": "efe2655346307196bf15073f3c12d1e34df50c26726b74be6668f1e3b4f5e598",
-            "sizeBytes": 1471
+            "sha256": "e5cc55c04a4039af0ddeda58c4bd7f0fbd94059a04a6a178b288a70bf2dc3262",
+            "sizeBytes": 1431
         },
         {
             "path": "Assets/Editor/Models/SaberInfo.cs.meta",
@@ -266,8 +266,8 @@
         },
         {
             "path": "Assets/Editor/Notes/NoteTools.cs",
-            "sha256": "bb1a4209fc4f121357918d8ba08ebf23a0e8306ab25c3edbf5eec0fb69355665",
-            "sizeBytes": 7062
+            "sha256": "656f93d000aab20a325f68051a8500a79dd6bde66c26bdfd7da6c7b520b10a90",
+            "sizeBytes": 6894
         },
         {
             "path": "Assets/Editor/Notes/NoteTools.cs.meta",
@@ -276,8 +276,8 @@
         },
         {
             "path": "Assets/Editor/Notes/bombMesh.txt",
-            "sha256": "d1a445b6444d95093a069327f26adfdf8be83249aa9edfde7048250871b168d6",
-            "sizeBytes": 7889
+            "sha256": "fe1a6685d99cbf0bc279bf097eb130e55c5c997bd5b90ac4888bb92ff603d490",
+            "sizeBytes": 7674
         },
         {
             "path": "Assets/Editor/Notes/bombMesh.txt.meta",
@@ -321,8 +321,8 @@
         },
         {
             "path": "Assets/Editor/Sabers/SaberTools.cs",
-            "sha256": "4fdbf474d07bc2e54473cc6c2aaf792039dacfef3f3da823a8fb1c80664a8576",
-            "sizeBytes": 6992
+            "sha256": "9359ca8f5c33877e637813a0b124c0334186706066628d2ab81d1302ac915119",
+            "sizeBytes": 6819
         },
         {
             "path": "Assets/Editor/Sabers/SaberTools.cs.meta",
@@ -341,13 +341,13 @@
         },
         {
             "path": "Assets/Editor/Updater.meta",
-            "sha256": "cbd4c00ac95113478a83740d4f054f2de359c4270442231ce161846c8c930926",
-            "sizeBytes": 180
+            "sha256": "9b47529c23a7d416f6d72ade04b4aadca7f00cb6cfeeeba8dcffeaa6620aeb74",
+            "sizeBytes": 172
         },
         {
             "path": "Assets/Editor/Updater/DownloadItem.cs",
-            "sha256": "df5581a582b4e14bd09fd6268350465ab18ab6cdf01c5d8788db8e259135c27c",
-            "sizeBytes": 116
+            "sha256": "6df5e1286925fb2b58cb0eb68398eb111f48ff04f9c787593df78357957743b1",
+            "sizeBytes": 111
         },
         {
             "path": "Assets/Editor/Updater/DownloadItem.cs.meta",
@@ -356,28 +356,28 @@
         },
         {
             "path": "Assets/Editor/Updater/ManifestFile.cs",
-            "sha256": "c1588461e643abf16e8343bed41be95832dfd533d0b76b587ffe1c8c8964d2e1",
-            "sizeBytes": 149
+            "sha256": "229c06dae340630da8f6114ff385ca87aa0c8aaa58fa92014c1ee90d29e6e9bd",
+            "sizeBytes": 141
         },
         {
             "path": "Assets/Editor/Updater/ManifestFile.cs.meta",
-            "sha256": "7c762a7d142d37f1fd9b98f1915d6df18177542e57695233b3ec7f620daaafd8",
-            "sizeBytes": 88
+            "sha256": "7788e0b233f632db475775776d01625d0328af90f17381fc7bdf3284a0c147cb",
+            "sizeBytes": 86
         },
         {
             "path": "Assets/Editor/Updater/ProjectManifest.cs",
-            "sha256": "a225009d36e658dda09a782224005def0015fabcc97ef0d8f2a0608081d4818c",
-            "sizeBytes": 227
+            "sha256": "e4004c2ec3f273fd9ab94350b0eca46a1e249ff6b3dec8c662084d0f46c77451",
+            "sizeBytes": 217
         },
         {
             "path": "Assets/Editor/Updater/ProjectManifest.cs.meta",
-            "sha256": "ddabd58e57d182e0ee14587989c7e92161f74aa6f356674ad2653244c42753bd",
-            "sizeBytes": 88
+            "sha256": "f638abaa1a56d7ab12fd00b0a59a2cb1f0f3f5e93cdc3fb247e68f2dcbc867d0",
+            "sizeBytes": 86
         },
         {
             "path": "Assets/Editor/Updater/UpdateInstallationAuditor.cs",
-            "sha256": "8045bec0c3724c3127d0f512654bfb5dd75b029c5b4695691078ef45a8b6b6d8",
-            "sizeBytes": 9334
+            "sha256": "32c3383cc7c2eb398b9c2b5d5819f2baf1f50da8b5af29cd6ef44cd29eb86fde",
+            "sizeBytes": 8999
         },
         {
             "path": "Assets/Editor/Updater/UpdateInstallationAuditor.cs.meta",
@@ -386,8 +386,8 @@
         },
         {
             "path": "Assets/Editor/Updater/UpdateInstaller.cs",
-            "sha256": "f048e0d5662f46d0d8f7acddbf9c51bb42140d4569854823a37d45135ce91e97",
-            "sizeBytes": 14986
+            "sha256": "8a6a66d33b8815da7ff4fd69749d6e3b4b87c45dfb64d59f6f9ea1151abfe59e",
+            "sizeBytes": 14488
         },
         {
             "path": "Assets/Editor/Updater/UpdateInstaller.cs.meta",
@@ -396,8 +396,8 @@
         },
         {
             "path": "Assets/Editor/Updater/UpdateManifestComparer.cs",
-            "sha256": "5950d99ad8ed3c749223a04f0c2ef0cb5990a0e0a3958c6b0235ba15f4569d29",
-            "sizeBytes": 71
+            "sha256": "4420050d0c8974a93013748a25fadf1ab7c52d5d3ad55aa3c54f02b3547efc86",
+            "sizeBytes": 65
         },
         {
             "path": "Assets/Editor/Updater/UpdateManifestComparer.cs.meta",
@@ -406,18 +406,18 @@
         },
         {
             "path": "Assets/Editor/Updater/UpdateManifestGenerator.cs",
-            "sha256": "c71b2c70f77c454530d71af6e2f50b4a51b3e083f6f82addaf1b1e08f4a3c2bf",
-            "sizeBytes": 8020
+            "sha256": "febd1cc1459e1b718e1d5d46fa7158ef05996120991caf3a89c755951c65c220",
+            "sizeBytes": 9100
         },
         {
             "path": "Assets/Editor/Updater/UpdateManifestGenerator.cs.meta",
-            "sha256": "06be4c28a7e7664f7268f0f4c58c593fcc2d35e9e6613e8c78100695c087a4b3",
-            "sizeBytes": 60
+            "sha256": "d6c677480a1750bb921e017f5eb617a2eaf7cc93e3ff1341cdab120a7376b264",
+            "sizeBytes": 59
         },
         {
             "path": "Assets/Editor/Updater/UpdatePlanBuilder.cs",
-            "sha256": "20d396ba44fce1d871ad0e4b3bfc6e48e0c86049e3410fc8cc3ad60f8718ead6",
-            "sizeBytes": 18655
+            "sha256": "950e14703acda53620a944014c2bc770bf13a0b8f3722ab4e2737ba7c9db5aab",
+            "sizeBytes": 18005
         },
         {
             "path": "Assets/Editor/Updater/UpdatePlanBuilder.cs.meta",
@@ -426,13 +426,13 @@
         },
         {
             "path": "Assets/Editor/Updater/UpdateVersionChecker.cs",
-            "sha256": "c5b9279b08fe11494fb61a45104f4114c2a94c66cc7fa13f10d0904242b7ec87",
-            "sizeBytes": 9605
+            "sha256": "6490f6f5c25be058ee6697e92e1bcd58edd84926886e02e1107636db594ab622",
+            "sizeBytes": 9326
         },
         {
             "path": "Assets/Editor/Updater/UpdateVersionChecker.cs.meta",
-            "sha256": "77337e4e877faa91cf1f55aa94be269a6779bd658fb9047e99d2818f5a26f729",
-            "sizeBytes": 60
+            "sha256": "2cc9ccb053332b34fbd159eac80849274e30400091fd4424f504036faa22a16e",
+            "sizeBytes": 59
         },
         {
             "path": "Assets/Editor/Updater/dummy.mat",
@@ -446,8 +446,8 @@
         },
         {
             "path": "Assets/Editor/Welcome.cs",
-            "sha256": "090aab13cb0a474d08226de6e3d9b914844a47e176257fccf278aff7df46712b",
-            "sizeBytes": 596
+            "sha256": "26d3769b91ee7a3cff49bbb0e0504f826295e484de70ac3532931625c097dee3",
+            "sizeBytes": 573
         },
         {
             "path": "Assets/Editor/Welcome.cs.meta",
@@ -456,8 +456,8 @@
         },
         {
             "path": "Assets/Editor/WelcomeWindow.cs",
-            "sha256": "160329745c70d2d902afed14ba73fef09dfe001fef92a3bbac06566ecd7ce617",
-            "sizeBytes": 1214
+            "sha256": "0fd0fec8cb8c349bd524d19d4f4432a0ea954c05f09bbb86f05fce8d13e6fdba",
+            "sizeBytes": 1174
         },
         {
             "path": "Assets/Editor/WelcomeWindow.cs.meta",
@@ -471,8 +471,8 @@
         },
         {
             "path": "Assets/Scenes/Notes.unity",
-            "sha256": "38ff61b2789dd3d9e7504ff08dfb3fb116c2802fe7ef995626e5259147103753",
-            "sizeBytes": 33788
+            "sha256": "5ec4aa2ec72ee2c313f248428cf85fde04890b7b96130ca64e3bd91cda6cdacd",
+            "sizeBytes": 32597
         },
         {
             "path": "Assets/Scenes/Notes.unity.meta",
@@ -481,8 +481,8 @@
         },
         {
             "path": "Assets/Scenes/Sabers.unity",
-            "sha256": "a4ad11b3dbd5102b40b75fc2568b92f8764174d6ff8390ed0bed70f7cf681be9",
-            "sizeBytes": 11790
+            "sha256": "6d726751c95acb4c51bfeaba29009845513e1423cd8dc2fd7650cdc0e6a34197",
+            "sizeBytes": 11360
         },
         {
             "path": "Assets/Scenes/Sabers.unity.meta",
@@ -491,8 +491,8 @@
         },
         {
             "path": "Assets/Scenes/XRDeviceSimualtor.unity",
-            "sha256": "12d7c3567d969f050988b0339c330a2f4e4b0086b39aa77b748ff03e83c63383",
-            "sizeBytes": 20168
+            "sha256": "41160e604425e2b33293e2f0085f6d4e1b9a49a03fc6bdfe82659043570063fd",
+            "sizeBytes": 19472
         },
         {
             "path": "Assets/Scenes/XRDeviceSimualtor.unity.meta",
@@ -896,8 +896,8 @@
         },
         {
             "path": "LICENSE",
-            "sha256": "662d9dbfd549dae31f706c091619ced6a8dbb4216f32466160c83dd73d045059",
-            "sizeBytes": 1085
+            "sha256": "c43fff7e0ac28213713dc52490de92ab14dd1bc0c2bc3f7f318b48f86e305651",
+            "sizeBytes": 1064
         },
         {
             "path": "LICENSE.meta",
