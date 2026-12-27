@@ -271,22 +271,4 @@ public class UpdateManifestGenerator : EditorWindow
         !string.IsNullOrWhiteSpace(value)
         && Version.TryParse(value, out var parsedVersion)
         && parsedVersion.Build >= -1;
-
-    [Serializable]
-    private class ProjectManifest
-    {
-        public int manifestVersion;
-        public string project;
-        public string version;
-        public string generatedAt;
-        public ManifestFile[] files;
-    }
-
-    [Serializable]
-    private class ManifestFile
-    {
-        public string path;
-        public string sha256;
-        public long sizeBytes;
-    }
 }
