@@ -7,7 +7,7 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.Networking;
 
-public static class UpdateInstaller
+internal static class UpdateInstaller
 {
     private const string RawFileBaseUrl = "https://raw.githubusercontent.com/qqrz997/CustomAssetProject/updater/";
     private const string ManifestFileName = "update-manifest.json";
@@ -183,7 +183,9 @@ public static class UpdateInstaller
             return new()
             {
                 success = true,
-                updateAvailable = remoteVersion > localVersion
+                updateAvailable = remoteVersion > localVersion,
+                localManifest = localManifest,
+                remoteManifest = remoteManifest
             };
         }
         catch (Exception exception)

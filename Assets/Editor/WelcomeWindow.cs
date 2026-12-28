@@ -1,17 +1,17 @@
-﻿using System;
-using UnityEditor;
+﻿using UnityEditor;
 using UnityEngine;
 
 public class WelcomeWindow : EditorWindow
 {
     private bool checkingForUpdate;
     private UpdateCheckResult updateCheckResult;
+    private Vector2 releaseNotesScrollPosition;
     
     public static void ShowWindow()
     {
         var window = GetWindow<WelcomeWindow>(true, "Welcome", true);
-        window.minSize = new(410, 156);
-        window.maxSize = new(410, 156);
+        window.minSize = new(410, 250);
+        window.maxSize = new(410, 250);
         window.Show();
     }
 
@@ -49,7 +49,44 @@ public class WelcomeWindow : EditorWindow
             "The project will automatically check for updates.",
             MessageType.Info
         );
-        
+
+        DrawReleaseNotes();
+        DrawUpdateButton();
+    }
+
+    private void DrawReleaseNotes()
+    {
+        EditorGUILayout.BeginVertical("box", GUILayout.Height(87));
+        releaseNotesScrollPosition = EditorGUILayout.BeginScrollView(releaseNotesScrollPosition);
+        if (checkingForUpdate)
+        {
+            EditorGUILayout.LabelField("Checking for updates...");
+        }
+        else if (updateCheckResult != null)
+        {
+            if (updateCheckResult.updateAvailable && updateCheckResult.remoteManifest?.releaseNotes?.Length > 0)
+            {
+                EditorGUILayout.LabelField("Update release notes:");
+                foreach (var releaseNote in updateCheckResult.remoteManifest.releaseNotes)
+                    EditorGUILayout.LabelField($"• {releaseNote}", EditorStyles.wordWrappedLabel);
+            }
+            else if (updateCheckResult.localManifest?.releaseNotes?.Length > 0)
+            {
+                EditorGUILayout.LabelField("Local version release notes:");
+                foreach (var releaseNote in updateCheckResult.localManifest.releaseNotes)
+                    EditorGUILayout.LabelField($"• {releaseNote}", EditorStyles.wordWrappedLabel);
+            }
+            else
+            {
+                EditorGUILayout.LabelField("No release notes.");
+            }
+        }
+        EditorGUILayout.EndScrollView();
+        EditorGUILayout.EndVertical();
+    }
+
+    private void DrawUpdateButton()
+    {
         using (new EditorGUI.DisabledScope(checkingForUpdate))
         {
             var buttonLabel = (checkingForUpdate, updateCheckResult) switch

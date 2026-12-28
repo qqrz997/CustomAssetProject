@@ -128,6 +128,7 @@ public class UpdateManifestGenerator : EditorWindow
             var manifest = new ProjectManifest
             {
                 version = version,
+                releaseNotes = releaseNotes.ToArray(),
                 files = files.ToArray()
             };
 
@@ -140,8 +141,7 @@ public class UpdateManifestGenerator : EditorWindow
                 "Successfully generated update manifest.\n\n" +
                 $"Version: {version}\nFiles included: {files.Count}\n\n" +
                 $"Location:\n{outputPath}",
-                "OK"
-            );
+                "OK");
 
             Debug.Log($"[UpdateManifestGenerator] Generated manifest with {files.Count} files.");
         }
