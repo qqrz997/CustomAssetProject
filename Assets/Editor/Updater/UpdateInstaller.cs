@@ -9,7 +9,7 @@ using UnityEngine.Networking;
 
 internal static class UpdateInstaller
 {
-    private const string RawFileBaseUrl = "https://raw.githubusercontent.com/qqrz997/CustomAssetProject/updater/";
+    private const string RawFileBaseUrl = "https://raw.githubusercontent.com/qqrz997/CustomAssetProject/main/";
     private const string ManifestFileName = "update-manifest.json";
     private const string RemoteManifestUrl = RawFileBaseUrl + ManifestFileName;
 
