@@ -139,9 +139,10 @@ crashlytics-build.properties
 
 # Project development specific files
 /.idea
+/[Aa]ssets/Settings/SaberProjectSettings.asset
 /[Aa]ssets/Personal
 /[Aa]ssets/Personal.meta
 /[Aa]ssets/Editor/WIP
 /[Aa]ssets/Editor/WIP.meta
 *.prefab
-Assets/Settings/SaberProjectSettings.asset
+*.prefab.meta
