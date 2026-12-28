@@ -73,4 +73,34 @@ public static class UITools
             Selection.objects = gos.Cast<Object>().ToArray();
         }
     }
+    
+    public static void List(List<string> list)
+    {
+        var removeIdx = -1;
+        
+        for (var i = 0; i < list.Count; i++)
+        {
+            EditorGUILayout.BeginHorizontal();
+
+            list[i] = EditorGUILayout.TextField(list[i]);
+
+            if (GUILayout.Button("-", GUILayout.Width(25)))
+            {
+                // Remove item after layout
+                removeIdx = i;
+            }
+
+            EditorGUILayout.EndHorizontal();
+        }
+
+        if (removeIdx >= 0)
+        {
+            list.RemoveAt(removeIdx);
+        }
+        
+        if (GUILayout.Button("+"))
+        {
+            list.Add(string.Empty);
+        }
+    }
 }

@@ -14,7 +14,10 @@ public class UpdateManifestGenerator : EditorWindow
 {
     private const string ManifestFileName = "update-manifest.json";
 
+    private SerializedObject serializedObject;
     private string version = "1.0.0";
+    [SerializeField] private List<string> releaseNotes = new();
+    private SerializedProperty releaseNotesProperty;
 
     [MenuItem("Tools/BS Asset Project/Generate Update Manifest")]
     public static void OpenWindow()
@@ -22,21 +25,33 @@ public class UpdateManifestGenerator : EditorWindow
         GetWindow<UpdateManifestGenerator>("Manifest Generator");
     }
 
+    private void OnEnable()
+    {
+        serializedObject = new(this);
+        releaseNotesProperty = serializedObject.FindProperty(nameof(releaseNotes));
+    }
+
     private void OnGUI()
     {
+        serializedObject.Update();
+        
         version = EditorGUILayout.TextField("Project Version", version);
 
+        UITools.List(releaseNotes);
+        
         GUILayout.Space(5);
 
         if (GUILayout.Button("Generate Manifest", GUILayout.Height(35)))
         {
             GenerateManifest();
         }
+        
+        serializedObject.ApplyModifiedProperties();
     }
 
     private void GenerateManifest()
     {
-        if (!IsValidVersion(version))
+        if (!UpdaterUtils.IsValidVersion(version))
         {
             EditorUtility.DisplayDialog(
                 "Invalid Version",
@@ -112,12 +127,7 @@ public class UpdateManifestGenerator : EditorWindow
 
             var manifest = new ProjectManifest
             {
-                manifestVersion = 1,
-                project = "CustomAssetProject",
                 version = version,
-                generatedAt = DateTime.UtcNow.ToString(
-                    "yyyy-MM-dd'T'HH:mm:ss'Z'",
-                    CultureInfo.InvariantCulture),
                 files = files.ToArray()
             };
 
@@ -223,9 +233,4 @@ public class UpdateManifestGenerator : EditorWindow
 
         return excludedDirectories.Contains(firstDirectory, StringComparer.OrdinalIgnoreCase);
     }
-
-    private static bool IsValidVersion(string value) =>
-        !string.IsNullOrWhiteSpace(value)
-        && Version.TryParse(value, out var parsedVersion)
-        && parsedVersion.Build >= -1;
 }

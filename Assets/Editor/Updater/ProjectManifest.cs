@@ -6,20 +6,16 @@ using System.Linq;
 [Serializable]
 internal class ProjectManifest
 {
-    public int manifestVersion;
-    public string project;
     public string version;
-    public string generatedAt;
+    public string[] releaseNotes ;
     public ManifestFile[] files;
 
     public void ThrowIfInvalid()
     {
-        if (manifestVersion != 1 
-            || files == null 
-            || string.IsNullOrWhiteSpace(version))
-        {
-            throw new("Manifest is invalid or unsupported.");
-        }
+        if (!UpdaterUtils.IsValidVersion(version))
+            throw new($"Manifest version is invalid: {version ?? "NULL"}");
+        if (files == null)
+            throw new("Manifest does not specify any files.");
     }
     
     public Dictionary<string, ManifestFile> BuildDictionary()
@@ -29,20 +25,15 @@ internal class ProjectManifest
         foreach (var file in files)
         {
             if (file == null || string.IsNullOrWhiteSpace(file.path) || string.IsNullOrWhiteSpace(file.sha256))
-            {
                 throw new("Manifest contains an invalid file entry.");
-            }
 
             var path = UpdaterUtils.NormalizePath(file.path);
+            
             if (!UpdaterUtils.IsSafeRelativePath(path))
-            {
-                throw new("Manifest contains an invalid path: " + path);
-            }
+                throw new($"Manifest contains an invalid path: {path}");
 
             if (!result.TryAdd(path, file))
-            {
-                throw new("Manifest contains a duplicate path: " + path);
-            }
+                throw new($"Manifest contains a duplicate path: {path}");
         }
 
         return result;

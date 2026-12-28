@@ -14,7 +14,12 @@ public static class UpdaterUtils
         && !path.Contains(":")
         && !path.Contains("\0")
         && path.Split('/').All(segment => !string.IsNullOrWhiteSpace(segment) && segment != "." && segment != "..");
-
+    
+    public static bool IsValidVersion(string value) =>
+        !string.IsNullOrWhiteSpace(value)
+        && Version.TryParse(value, out var parsedVersion)
+        && parsedVersion >= new Version(0, 0, 0);
+    
     public static string NormalizePath(string path) => 
         path.Replace('\\', '/').Trim();
     
