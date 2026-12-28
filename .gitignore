@@ -144,3 +144,4 @@ crashlytics-build.properties
 /[Aa]ssets/Editor/WIP
 /[Aa]ssets/Editor/WIP.meta
 *.prefab
+Assets/Settings/SaberProjectSettings.asset

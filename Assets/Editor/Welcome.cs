@@ -11,6 +11,7 @@ public class Welcome
         EditorApplication.delayCall += ShowWelcome;
     }
 
+    [MenuItem("Window/BS Asset Project/Show Welcome")]
     private static void ShowWelcome()
     {
         WelcomeWindow.ShowWindow();
