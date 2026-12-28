@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Diagnostics;
 using System.IO;
+using UnityEditor;
 using Debug = UnityEngine.Debug;
 
 public class BeatSaberLauncher
@@ -8,46 +9,40 @@ public class BeatSaberLauncher
     private static ProjectSettings Settings => ProjectSettings.GetOrCreateSettings();
 
     private static Process console;
-    private static Process beatSaber;
     
-    public static bool TryStartBeatSaber(out string message)
+    public static void TryStartBeatSaber()
     {
-        message = string.Empty;
         try
         {
             if (console is { HasExited: false })
             {
-                message = "BeatSaber is already running";
-                return false;
+                DisplayError("BeatSaber is already running");
+                return;
             }
             
             if (string.IsNullOrEmpty(Settings.beatSaberPath))
             {
-                message = "Please set the Beat Saber path";
-                return false;
+                DisplayError("Please set the Beat Saber path");
+                return;
             }
             
             var beatSaberExe = new FileInfo(Path.Combine(Settings.beatSaberPath, "Beat Saber.exe"));
             if (!beatSaberExe.Exists)
             {
-                message = "Beat Saber.exe not found at given path.";
-                return false;
+                DisplayError("Beat Saber.exe not found at given path.");
+                return;
             }
 
-            beatSaber = LaunchExe();
-            if (beatSaber == null)
+            if (LaunchExe() == null)
             {
-                message = "Could not start BeatSaber, failed to create process";
-                return false;
+                DisplayError("Could not start BeatSaber, failed to create process");
             }
-            return true;
         }
         catch (Exception e)
         {
             Debug.LogError("Could not start BeatSaber");
             Debug.LogException(e);
-            message = $"Encountered a problem: {e.GetType().Name}, check console";
-            return false;
+            DisplayError($"Encountered a problem: {e.GetType().Name}, check console");
         }
     }
 
@@ -60,28 +55,28 @@ public class BeatSaberLauncher
             throw new("Failed to start console process");
         }
         
-        var beatSaber = Process.Start(new ProcessStartInfo
-        {
+        var beatSaber = Process.Start(new ProcessStartInfo {
             FileName = Path.Combine(Settings.beatSaberPath, "Beat Saber.exe"),
             WorkingDirectory = Settings.beatSaberPath,
             ArgumentList = { "--no-yeet", "--verbose", $"{console.Id}" ,"fpfc", "--auto_play" },
             UseShellExecute = false,
             CreateNoWindow = false,
-            Environment =
-            {
+            Environment = {
                 { "SteamAppId", "620980" },
                 { "SteamGameId", "620980" },
                 { "SteamOverlayGameId", "620980" }
             }
         });
 
-        if (beatSaber is null)
-        {
-            console.Kill();
-            console.Dispose();
-            throw new("Failed to start Beat Saber process");
-        }
+        if (beatSaber is not null) return beatSaber;
         
-        return beatSaber;
+        console.Kill();
+        console.Dispose();
+        throw new("Failed to start Beat Saber process");
+    }
+    
+    private static void DisplayError(string error)
+    {
+        EditorUtility.DisplayDialog("Launch Failed", error, "OK");
     }
 }

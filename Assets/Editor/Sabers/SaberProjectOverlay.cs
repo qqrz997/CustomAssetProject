@@ -1,56 +1,31 @@
 ﻿using UnityEditor;
-using UnityEngine;
+using UnityEditor.Overlays;
+using UnityEngine.UIElements;
 
-[InitializeOnLoad]
-public class SaberProjectOverlay
+[Overlay(typeof(SceneView), "AssetProject", defaultDisplay = true, defaultDockZone = DockZone.LeftColumn,
+    defaultDockPosition = DockPosition.Bottom )]
+public class SaberProjectOverlay : Overlay
 {
-    private static ProjectSettings Settings => ProjectSettings.GetOrCreateSettings();
-    
-    static SaberProjectOverlay()
+    public override VisualElement CreatePanelContent()
     {
-        SceneView.duringSceneGui -= DrawGUI;
-        SceneView.duringSceneGui += DrawGUI;
-    }
-    
-    private const int WindowWidth = 150;
-    private const int HeaderHeight = 25;
-    
-    private static SceneView currentSceneView;
-    private static Rect windowRect = new(0, 0, WindowWidth, HeaderHeight);
+        var root = new VisualElement {
+            style = {
+                flexDirection = FlexDirection.Column,
+                paddingLeft = 2,
+                paddingRight = 2,
+                paddingTop = 2,
+                paddingBottom = 2
+            }
+        };
 
-    private static void DrawGUI(SceneView sceneView)
-    {
-        currentSceneView = sceneView;
-        if (Settings.showOverlay)
-            windowRect = GUILayout.Window(6767, windowRect, DraggableWindowContent, "Menu");
-    }
+        root.AddButton("Settings", ProjectSettings.OpenSettingsScreen, true, true);
+        root.AddSpacer();
+        root.AddButton("Saber Tools", SaberTools.OpenSaberTools, true);
+        root.AddButton("Note Tools", NoteTools.OpenNoteTools, false, true);
+        root.AddSpacer();
+        root.AddButton("Exporter", ModelExporterWindow.ShowWindow, true);
+        root.AddButton("Run Beat Saber", BeatSaberLauncher.TryStartBeatSaber, false, true);
 
-    private static void DraggableWindowContent(int id)
-    {
-        GUILayout.BeginVertical();
-        HandleWindowElements();
-        GUILayout.EndVertical();
-        GUI.DragWindow(new(0, 0, WindowWidth, HeaderHeight));
-    }
-
-    private static void HandleWindowElements()
-    {
-        if (GUILayout.Button("Settings"))
-            ProjectSettings.OpenSettingsScreen();
-        if (GUILayout.Button("Exporter"))
-            ModelExporterWindow.ShowWindow();
-        if (GUILayout.Button("Saber Tools"))
-            SaberTools.OpenSaberTools();
-        
-        GUILayout.Space(10);
-        if (GUILayout.Button("Start BeatSaber") 
-            && !BeatSaberLauncher.TryStartBeatSaber(out var message))
-            ShowNotification(message, 3);
-    }
-
-    private static void ShowNotification(string text, float duration = 1f)
-    {
-        currentSceneView.ShowNotification(new(text), duration);
-        SceneView.RepaintAll();
+        return root;
     }
 }

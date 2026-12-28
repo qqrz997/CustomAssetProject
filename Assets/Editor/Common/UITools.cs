@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEditor;
 using UnityEngine;
+using UnityEngine.UIElements;
 using Object = UnityEngine.Object;
 
 public static class UITools
@@ -103,4 +104,36 @@ public static class UITools
             list.Add(string.Empty);
         }
     }
+    
+    public static void AddButton(
+        this VisualElement parent, string text, Action callback, 
+        bool first = false, bool last = false)
+    {
+        var button = new Button(callback) {
+            text = text,
+            style = {
+                height = 19,
+                flexGrow = 1,
+                // Remove default button spacing
+                marginTop = 0,
+                marginBottom = 0,
+                marginLeft = 0,
+                marginRight = 0,
+                // Shared button appearance
+                borderLeftWidth = 0,
+                borderRightWidth = 0,
+                borderTopWidth = 0,
+                borderBottomWidth = last ? 0 : 1,
+                // Rounded outer edges only
+                borderTopLeftRadius = first ? 2 : 0,
+                borderTopRightRadius = first ? 2 : 0,
+                borderBottomLeftRadius = last ? 2 : 0,
+                borderBottomRightRadius = last ? 2 : 0
+            }
+        };
+        parent.Add(button);
+    }
+
+    public static void AddSpacer(this VisualElement parent, float height = 5f) => parent.Add(
+        new() { style = { height = height, width = height } });
 }
