@@ -108,6 +108,14 @@ internal static class UpdateInstaller
                     Directory.CreateDirectory(directory);
                 }
 
+                // Back up locally modified files before overwriting them
+                if (File.Exists(fullPath) && oldFiles.TryGetValue(entry.Key, out var oldFile))
+                {
+                    var localHash = UpdaterUtils.CalculateSHA256(fullPath);
+                    if (!UpdaterUtils.HashesEqual(localHash, oldFile.sha256))
+                        File.Copy(fullPath, fullPath + ".bak", true);
+                }
+
                 await File.WriteAllBytesAsync(fullPath, entry.Value);
 
                 applied++;
@@ -229,8 +237,8 @@ internal static class UpdateInstaller
                 var localUnmodified = UpdaterUtils.HashesEqual(localHash, oldFile.sha256);
                 var remoteChanged = !UpdaterUtils.HashesEqual(oldFile.sha256, remoteFile.sha256);
 
-                // Update only when the local file still matches its baseline
-                shouldDownload = localUnmodified && remoteChanged;
+                // Download if the official file changed or the local file was modified
+                shouldDownload = !localUnmodified || remoteChanged;
             }
 
             if (shouldDownload)
