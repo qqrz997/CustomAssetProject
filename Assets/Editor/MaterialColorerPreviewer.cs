@@ -7,22 +7,31 @@ using UnityEngine;
 public class MaterialColorerPreviewer : UnityEditor.Editor
 {
     private static ProjectSettings Settings => ProjectSettings.GetOrCreateSettings();
-    
-    public static void RefreshAll()
+
+    public override void OnInspectorGUI()
     {
-        EditorApplication.delayCall -= RefreshAll;
-        foreach (var colorer in Resources.FindObjectsOfTypeAll<MaterialColorer>())
+        EditorGUI.BeginChangeCheck();
+        DrawDefaultInspector();
+
+        if (EditorGUI.EndChangeCheck())
         {
-            if (colorer.gameObject.scene.IsValid() && colorer.gameObject.scene.isLoaded) ApplyPreview(colorer);
+            foreach (var obj in targets) ApplyPreview((MaterialColorer)obj);
+            SceneView.RepaintAll();
         }
     }
 
-    [DrawGizmo(GizmoType.Selected | GizmoType.NonSelected)]
-    private static void DrawGizmo(MaterialColorer colorer, GizmoType gizmoType)
+    public static void RefreshAll()
     {
-        ApplyPreview(colorer);
+        foreach (var colorer in Resources.FindObjectsOfTypeAll<MaterialColorer>())
+        {
+            if (colorer != null
+                && colorer.gameObject.scene.IsValid()
+                && colorer.gameObject.scene.isLoaded)
+                ApplyPreview(colorer);
+        }
+        SceneView.RepaintAll();
     }
-    
+
     private static void ApplyPreview(MaterialColorer colorer)
     {
         if (colorer == null) return;
