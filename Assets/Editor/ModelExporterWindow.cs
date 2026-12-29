@@ -14,7 +14,6 @@ public class ModelExporterWindow : EditorWindow
     private readonly List<IExportableAsset> assets = new();
     private Vector2 scrollPosition = Vector2.zero;
     private bool isExporting;
-    private bool exportClicked;
 
     [MenuItem("Window/BS Asset Project/Exporter", priority = 51)]
     public static void ShowWindow()
@@ -96,20 +95,18 @@ public class ModelExporterWindow : EditorWindow
         GUI.color = !asset.IsReadyForExport ? ValidationMessage.ErrorColor
             : isWarning ? ValidationMessage.WarningColor
             : ValidationMessage.SuccessColor;
-        if (GUILayout.Button("Export", GUILayout.Height(25)))
+        if (GUILayout.Button("Export", GUILayout.Height(25)) && !isExporting)
         {
-            exportClicked = true;
+            isExporting = true;
+            EditorApplication.delayCall += () => ModelExporter.ExportAsset(asset, () =>
+            {
+                isExporting = false;
+                Repaint();
+            });
         }
         GUI.color = Color.white;
 
         EditorGUI.EndDisabledGroup();
         GUILayout.EndVertical();
-
-        if (!isExporting && exportClicked)
-        {
-            isExporting = true;
-            exportClicked = false;
-            ModelExporter.ExportAsset(asset, onComplete: () => isExporting = false);
-        }
     }
 }
