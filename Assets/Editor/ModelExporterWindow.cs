@@ -53,6 +53,7 @@ public class ModelExporterWindow : EditorWindow
             UITools.CenterHeader("There aren't any sabers in the scene", Color.yellow);
             if (GUILayout.Button("Create saber using Saber Tools", GUILayout.Height(25)))
                 SaberTools.OpenSaberTools();
+            EditorGUI.EndDisabledGroup();
             return;
         }
 
