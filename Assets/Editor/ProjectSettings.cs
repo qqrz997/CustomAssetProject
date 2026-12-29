@@ -13,7 +13,6 @@ internal class ProjectSettings : ScriptableObject
     [SerializeField] public string beatSaberPath;
     [SerializeField] public string author;
     [SerializeField] public string exportFilename = "{ModelName}";
-    [SerializeField] public bool showOverlay = true;
 
     [SerializeField] public bool showGuides = true;
     [SerializeField] public float guidesTransparency = 0.3f;
