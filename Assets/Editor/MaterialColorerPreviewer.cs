@@ -18,12 +18,13 @@ public class MaterialColorerPreviewer : UnityEditor.Editor
 
     public override void OnInspectorGUI()
     {
-        EditorGUI.BeginChangeCheck();
         DrawDefaultInspector();
 
-        if (EditorGUI.EndChangeCheck())
+        EditorGUILayout.Space();
+
+        if (GUILayout.Button("Clear Preview"))
         {
-            foreach (var obj in targets) ApplyPreview((MaterialColorer)obj);
+            foreach (var obj in targets) ClearPreview((MaterialColorer)obj);
             SceneView.RepaintAll();
         }
     }
@@ -32,18 +33,19 @@ public class MaterialColorerPreviewer : UnityEditor.Editor
     {
         foreach (var colorer in Resources.FindObjectsOfTypeAll<MaterialColorer>())
         {
-            if (colorer != null
-                && colorer.gameObject.scene.IsValid()
-                && colorer.gameObject.scene.isLoaded)
-                ApplyPreview(colorer);
+            if (colorer.gameObject.scene.IsValid() && colorer.gameObject.scene.isLoaded)
+            {
+                var color = Settings.colorScheme.ColorForType(colorer.ColorSchemeType);
+                colorer.SetColor(color);
+            }
         }
-        SceneView.RepaintAll();
     }
 
-    private static void ApplyPreview(MaterialColorer colorer)
+    private static void ClearPreview(MaterialColorer colorer)
     {
-        if (colorer == null) return;
-        var color = Settings.colorScheme.ColorForType(colorer.ColorSchemeType);
-        colorer.SetColor(color);
+        var renderer = colorer.GetComponent<MeshRenderer>();
+        for (int i = 0; i < renderer.sharedMaterials.Length; i++)
+            renderer.SetPropertyBlock(null, i);
+        RefreshAll();
     }
 }
